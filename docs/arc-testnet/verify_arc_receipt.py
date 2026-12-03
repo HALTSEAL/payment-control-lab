@@ -9,6 +9,9 @@ from urllib.request import Request, urlopen
 RPC = "https://rpc.testnet.arc.io"
 CHAIN_ID = 5_042_002
 TX = "0x9a83ed0fe07f019b1182759c468abdaad94ec3c4a3184c08c4b85f37ac4706ad"
+BLOCK = 73_060_084
+SENDER = "0xfe5023abe5ac54c659f377cacc4201f1b3af75ef"
+RECIPIENT = "0xd6b3d5075c0abed5cc55fc23e9cb2573c40e42d6"
 NATIVE_USDC = "0xfffffffffffffffffffffffffffffffffffffffe"
 TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 ONE_NATIVE_USDC = 10**18
@@ -38,6 +41,8 @@ def check(chain, receipt):
         raise ValueError("Original receipt unavailable or hash mismatch")
     if receipt.get("status") != "0x1" or not receipt.get("blockNumber"):
         raise ValueError("Receipt does not show a successful mined transaction")
+    if int(receipt["blockNumber"], 16) != BLOCK:
+        raise ValueError("Block differs from the published receipt")
 
     matches = []
     for log in receipt["logs"]:
@@ -55,6 +60,8 @@ def check(chain, receipt):
             matches.append((sender, receiver))
     if len(matches) != 1:
         raise ValueError(f"Expected one 1 test USDC event, observed {len(matches)}")
+    if matches[0] != (SENDER, RECIPIENT):
+        raise ValueError("Event addresses differ from the published receipt")
     return {"network": "Arc Testnet", "transaction": TX, "block": int(receipt["blockNumber"], 16),
             "amount_test_usdc": "1", "from": matches[0][0], "to": matches[0][1]}
 
