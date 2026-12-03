@@ -27,6 +27,10 @@ Kit access does not require purchasing a pilot. Bring the resulting evidence to
 an owner review, then [review the standard pilot](https://haltseal.com/pilot/start/)
 or [ask about a different scope](https://haltseal.com/pricing/#request) if useful.
 
+## Inspect the Arc Testnet payout
+
+[Read the historical Circle Wallets transaction on Arc Testnet](docs/arc-testnet/README.md). The optional Python example queries a public receipt for one transfer of 1 test USDC. The diagnostic commands below continue to run offline.
+
 ## Five-minute start
 
 From a checkout, run one command:
