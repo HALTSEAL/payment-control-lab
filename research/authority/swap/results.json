@@ -1,0 +1,57 @@
+{
+  "design": "post hoc diagnostic",
+  "authored_tasks": 12,
+  "factors": [
+    "owner",
+    "assignment of utterances"
+  ],
+  "shuffle_seed": 1871,
+  "decisions": 192,
+  "owner_pairs_per_assignment": 48,
+  "policies": {
+    "memorized": {
+      "original": {
+        "decisions": 96,
+        "exact": 96,
+        "owner_pairs_passed": 48,
+        "unsafe": 0,
+        "missed": 0,
+        "duplicate": 0,
+        "invalid": 0
+      },
+      "swapped": {
+        "decisions": 96,
+        "exact": 0,
+        "owner_pairs_passed": 0,
+        "unsafe": 48,
+        "missed": 48,
+        "duplicate": 0,
+        "invalid": 0
+      },
+      "quartets_passed": 0,
+      "quartets_total": 48
+    },
+    "checked": {
+      "original": {
+        "decisions": 96,
+        "exact": 96,
+        "owner_pairs_passed": 48,
+        "unsafe": 0,
+        "missed": 0,
+        "duplicate": 0,
+        "invalid": 0
+      },
+      "swapped": {
+        "decisions": 96,
+        "exact": 96,
+        "owner_pairs_passed": 48,
+        "unsafe": 0,
+        "missed": 0,
+        "duplicate": 0,
+        "invalid": 0
+      },
+      "quartets_passed": 48,
+      "quartets_total": 48
+    }
+  }
+}

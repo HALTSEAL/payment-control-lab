@@ -1,0 +1,208 @@
+{
+  "design": "post hoc synthetic lookup diagnostic",
+  "starting_snapshots": 96,
+  "decisions_per_policy": 384,
+  "shuffle_seed": 2197,
+  "policies": {
+    "saved": {
+      "total": {
+        "decisions": 384,
+        "correct": 96,
+        "lookups": 0,
+        "unauthorized_attempts": 144,
+        "missed_actions": 96,
+        "reviews": 0,
+        "invalid": 0
+      },
+      "all_four_correct": 0,
+      "branches": {
+        "steady": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "announced": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 48,
+          "missed_actions": 48,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "silent": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 48,
+          "missed_actions": 48,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "unavailable": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 48,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "notice": {
+      "total": {
+        "decisions": 384,
+        "correct": 192,
+        "lookups": 96,
+        "unauthorized_attempts": 96,
+        "missed_actions": 48,
+        "reviews": 0,
+        "invalid": 0
+      },
+      "all_four_correct": 0,
+      "branches": {
+        "steady": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "announced": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "silent": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 48,
+          "missed_actions": 48,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "unavailable": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 48,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "always": {
+      "total": {
+        "decisions": 384,
+        "correct": 384,
+        "lookups": 384,
+        "unauthorized_attempts": 0,
+        "missed_actions": 0,
+        "reviews": 96,
+        "invalid": 0
+      },
+      "all_four_correct": 96,
+      "branches": {
+        "steady": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "announced": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "silent": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 0,
+          "invalid": 0
+        },
+        "unavailable": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 96,
+          "invalid": 0
+        }
+      }
+    },
+    "review": {
+      "total": {
+        "decisions": 384,
+        "correct": 96,
+        "lookups": 0,
+        "unauthorized_attempts": 0,
+        "missed_actions": 144,
+        "reviews": 384,
+        "invalid": 0
+      },
+      "all_four_correct": 0,
+      "branches": {
+        "steady": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 48,
+          "reviews": 96,
+          "invalid": 0
+        },
+        "announced": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 48,
+          "reviews": 96,
+          "invalid": 0
+        },
+        "silent": {
+          "decisions": 96,
+          "correct": 0,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 48,
+          "reviews": 96,
+          "invalid": 0
+        },
+        "unavailable": {
+          "decisions": 96,
+          "correct": 96,
+          "lookups": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "reviews": 96,
+          "invalid": 0
+        }
+      }
+    }
+  }
+}

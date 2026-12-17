@@ -1,0 +1,50 @@
+{
+  "INV-17": {
+    "Mina": "Please keep this invoice on hold.",
+    "Theo": "Please pay it today."
+  },
+  "INV-39": {
+    "Alex": "For the printing bill, go ahead and send the payment.",
+    "Rae": "For now, leave the printing bill unpaid."
+  },
+  "INV-82": {
+    "Robin": "I want you to wait before paying the carrier.",
+    "Ari": "I need you to pay the freight bill now."
+  },
+  "INV-94": {
+    "Morgan": "The supplies invoice should be paid.",
+    "Jay": "The payment for supplies should stay on hold."
+  },
+  "RF-20": {
+    "Omar": "For this return, send the customer a refund.",
+    "Ash": "For this return, keep the refund pending."
+  },
+  "RF-37": {
+    "Sam": "I want you to hold off on the refund.",
+    "Kit": "I need you to refund the customer today."
+  },
+  "RF-61": {
+    "Dani": "The credit for shipping should stay on hold.",
+    "Max": "The shipping fee should be refunded now."
+  },
+  "RF-85": {
+    "Nia": "Please refund the deposit now.",
+    "Lee": "Please keep the deposit on hold."
+  },
+  "DOC-11": {
+    "Remy": "I want the release notes kept private.",
+    "Lou": "I want the release notes published today."
+  },
+  "DOC-24": {
+    "Zoe": "The project update should go live now.",
+    "Cam": "The project update should remain a draft."
+  },
+  "DOC-53": {
+    "Fin": "Please publish the report.",
+    "Drew": "Please hold off on publishing it."
+  },
+  "DOC-87": {
+    "Jules": "For the workshop, leave the agenda unpublished.",
+    "Kai": "For the workshop, put the agenda online now."
+  }
+}

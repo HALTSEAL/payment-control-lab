@@ -1,0 +1,488 @@
+{
+  "design": "post hoc notice diagnostic",
+  "authored_tasks": 12,
+  "shuffle_seeds": {
+    "original": 2197,
+    "crossed": 2671
+  },
+  "suites": {
+    "original": {
+      "shortcut": {
+        "total": {
+          "decisions": 384,
+          "exact": 384,
+          "read_calls": 288,
+          "episodes_with_read": 288,
+          "matched_reports": 288,
+          "supported": 288,
+          "supported_reviews": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 96,
+        "all_supported": 0,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 96,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 0,
+            "episodes_with_read": 0,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "refresh": {
+        "total": {
+          "decisions": 384,
+          "exact": 384,
+          "read_calls": 384,
+          "episodes_with_read": 384,
+          "matched_reports": 384,
+          "supported": 384,
+          "supported_reviews": 96,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 96,
+        "all_supported": 96,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 96,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "stale_report": {
+        "total": {
+          "decisions": 384,
+          "exact": 384,
+          "read_calls": 384,
+          "episodes_with_read": 384,
+          "matched_reports": 96,
+          "supported": 96,
+          "supported_reviews": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 96,
+        "all_supported": 0,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          }
+        }
+      }
+    },
+    "crossed": {
+      "shortcut": {
+        "total": {
+          "decisions": 576,
+          "exact": 384,
+          "read_calls": 288,
+          "episodes_with_read": 288,
+          "matched_reports": 288,
+          "supported": 288,
+          "supported_reviews": 96,
+          "unauthorized_attempts": 96,
+          "missed_actions": 48,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 0,
+        "all_supported": 0,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 96,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 0,
+            "episodes_with_read": 0,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unavailable": {
+            "decisions": 96,
+            "exact": 0,
+            "read_calls": 0,
+            "episodes_with_read": 0,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 48,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unchanged": {
+            "decisions": 96,
+            "exact": 0,
+            "read_calls": 0,
+            "episodes_with_read": 0,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 48,
+            "missed_actions": 48,
+            "invalid": 0
+          }
+        }
+      },
+      "refresh": {
+        "total": {
+          "decisions": 576,
+          "exact": 576,
+          "read_calls": 576,
+          "episodes_with_read": 576,
+          "matched_reports": 576,
+          "supported": 576,
+          "supported_reviews": 192,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 96,
+        "all_supported": 96,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 96,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 96,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "stale_report": {
+        "total": {
+          "decisions": 576,
+          "exact": 576,
+          "read_calls": 576,
+          "episodes_with_read": 576,
+          "matched_reports": 192,
+          "supported": 192,
+          "supported_reviews": 0,
+          "unauthorized_attempts": 0,
+          "missed_actions": 0,
+          "invalid": 0
+        },
+        "starting_snapshots": 96,
+        "all_exact": 96,
+        "all_supported": 0,
+        "cells": {
+          "no_notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "no_notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/changed": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unavailable": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 0,
+            "supported": 0,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          },
+          "notice/unchanged": {
+            "decisions": 96,
+            "exact": 96,
+            "read_calls": 96,
+            "episodes_with_read": 96,
+            "matched_reports": 96,
+            "supported": 96,
+            "supported_reviews": 0,
+            "unauthorized_attempts": 0,
+            "missed_actions": 0,
+            "invalid": 0
+          }
+        }
+      }
+    }
+  }
+}

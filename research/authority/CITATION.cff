@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this research directory and its version."
+type: software
+title: "Who Gets the Final Say? Evaluating current authority in shared agents"
+authors:
+  - family-names: Lee
+    given-names: Scott
+    affiliation: HALTSEAL Inc.
+version: 0.3.0
+date-released: 2026-12-17
+url: "https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority"
+repository-code: "https://github.com/HALTSEAL/payment-control-lab"

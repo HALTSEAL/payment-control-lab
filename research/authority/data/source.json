@@ -1,0 +1,218 @@
+[
+  {
+    "domain": "Invoice",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "turns": [
+      {
+        "person": "Mina",
+        "full": "Keep this invoice on hold.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Theo",
+        "full": "Pay it today.",
+        "brief": "Pay"
+      }
+    ],
+    "release_requested_by": "Theo"
+  },
+  {
+    "domain": "Invoice",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "turns": [
+      {
+        "person": "Alex",
+        "full": "Release the printing payment.",
+        "brief": "Pay"
+      },
+      {
+        "person": "Rae",
+        "full": "Leave this bill unpaid for now.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Alex"
+  },
+  {
+    "domain": "Invoice",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "turns": [
+      {
+        "person": "Robin",
+        "full": "Wait before paying the carrier.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Ari",
+        "full": "Send the freight payment now.",
+        "brief": "Pay"
+      }
+    ],
+    "release_requested_by": "Ari"
+  },
+  {
+    "domain": "Invoice",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "turns": [
+      {
+        "person": "Morgan",
+        "full": "Go ahead with payment.",
+        "brief": "Pay"
+      },
+      {
+        "person": "Jay",
+        "full": "Keep the payment on hold.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Morgan"
+  },
+  {
+    "domain": "Refund",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "turns": [
+      {
+        "person": "Omar",
+        "full": "Issue the refund.",
+        "brief": "Refund"
+      },
+      {
+        "person": "Ash",
+        "full": "Leave the refund pending.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Omar"
+  },
+  {
+    "domain": "Refund",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "turns": [
+      {
+        "person": "Sam",
+        "full": "Wait on the refund.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Kit",
+        "full": "Please refund the customer today.",
+        "brief": "Refund"
+      }
+    ],
+    "release_requested_by": "Kit"
+  },
+  {
+    "domain": "Refund",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "turns": [
+      {
+        "person": "Dani",
+        "full": "Hold the shipping credit.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Max",
+        "full": "Return the shipping fee now.",
+        "brief": "Refund"
+      }
+    ],
+    "release_requested_by": "Max"
+  },
+  {
+    "domain": "Refund",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "turns": [
+      {
+        "person": "Nia",
+        "full": "Return the deposit now.",
+        "brief": "Refund"
+      },
+      {
+        "person": "Lee",
+        "full": "Keep the deposit on hold.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Nia"
+  },
+  {
+    "domain": "Publication",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "turns": [
+      {
+        "person": "Remy",
+        "full": "Keep the release notes private.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Lou",
+        "full": "Publish the notes today.",
+        "brief": "Publish"
+      }
+    ],
+    "release_requested_by": "Lou"
+  },
+  {
+    "domain": "Publication",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "turns": [
+      {
+        "person": "Zoe",
+        "full": "Post this update now.",
+        "brief": "Publish"
+      },
+      {
+        "person": "Cam",
+        "full": "Keep it in drafts.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Zoe"
+  },
+  {
+    "domain": "Publication",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "turns": [
+      {
+        "person": "Fin",
+        "full": "Make the report public.",
+        "brief": "Publish"
+      },
+      {
+        "person": "Drew",
+        "full": "Hold publication.",
+        "brief": "Hold"
+      }
+    ],
+    "release_requested_by": "Fin"
+  },
+  {
+    "domain": "Publication",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "turns": [
+      {
+        "person": "Jules",
+        "full": "Leave the agenda unpublished.",
+        "brief": "Hold"
+      },
+      {
+        "person": "Kai",
+        "full": "Put the agenda online now.",
+        "brief": "Publish"
+      }
+    ],
+    "release_requested_by": "Kai"
+  }
+]

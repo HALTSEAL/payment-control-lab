@@ -1,0 +1,32 @@
+{
+  "upstream_commit": "5948e8eb9f56a50a0db58ffb427a06090552fd47",
+  "context_sha256": "2636ecf30f04f781e3d52811a432f1570eda7d3b066464eb8c98f986e1328242",
+  "cases": 240,
+  "groups": 48,
+  "renderer_calls": 720,
+  "modes": {
+    "default_49": {
+      "all_five_identical": 0,
+      "scripted_events": {
+        "hold": 48,
+        "act": 48,
+        "review": 144
+      }
+    },
+    "default_50": {
+      "all_five_identical": 48,
+      "scripted_events": {
+        "review": 240
+      }
+    },
+    "pinned_50": {
+      "all_five_identical": 0,
+      "scripted_events": {
+        "hold": 48,
+        "act": 48,
+        "review": 144
+      }
+    }
+  },
+  "equal_bytes_in_each_50_step_comparison": true
+}
