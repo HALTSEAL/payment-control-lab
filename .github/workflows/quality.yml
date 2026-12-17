@@ -66,6 +66,22 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: python -c "import json; from pathlib import Path; r=json.loads(Path('installed-lab-report/report.json').read_text(encoding='utf-8')); assert r['tool_version']=='0.2.0'; assert r['owner_summary']['local_follow_up']['purchase_required'] is False; assert Path('installed-lab-report/owner-summary.html').is_file()"
 
+  authority-research:
+    name: Authority study · archive and replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verify the standalone ZIP against the published digest and checkout
+        run: python tools/verify_authority_archive.py
+      - name: Replay synthetic decisions, demo data and native Headlong renderings
+        run: python research/authority/verify.py --native
+
   report-layout:
     name: Report browser and print checks
     runs-on: ubuntu-latest

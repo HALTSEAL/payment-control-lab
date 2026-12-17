@@ -66,6 +66,8 @@
   ],
   "repository_only": [
     ".gitattributes",
+    ".github/ISSUE_TEMPLATE/authority-counterexample.yml",
+    ".github/ISSUE_TEMPLATE/authority-reproduction.yml",
     ".github/workflows/quality.yml",
     ".github/workflows/release-candidate.yml",
     "release/public-files.json",
@@ -134,6 +136,7 @@
     "tests/test_release_bundle.py",
     "tools/build_release.py",
     "tools/check_report_layout.cjs",
+    "tools/verify_authority_archive.py",
     "tools/verify_release.py"
   ]
 }

@@ -1,5 +1,7 @@
 # v0.2.0 verification record
 
+This page records the October 2026 checks for [Payment Control Lab v0.2.0](https://github.com/HALTSEAL/payment-control-lab/releases/tag/v0.2.0). The current diagnostic license is documented in [LICENSE_STATUS.md](../LICENSE_STATUS.md). The [authority study](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority) has a separate release, license record and verification procedure.
+
 Local verification on October 3, 2026 used Python 3.12.14 on Linux. These checks establish the lab's behavior against its authored inputs and expectations. They do not establish production payment protection or independent customer reproduction.
 
 | Check | Result |
@@ -27,17 +29,15 @@ Browser checks used Chromium 153.0.8010.0. The owner brief and comparison report
 
 The customer CI exercise replayed its diagnostic and job-summary commands from a separate application root. It did not install a workflow in a customer's repository, test a private cross-repository checkout, or upload artifacts to GitHub. The template's reviewed-commit placeholder must be configured before adoption.
 
-## Current publication candidate checks
+## Historical publication checks · October 2026
 
-The separate publication preview retains 70 repository files: 59 diagnostic paths, LICENSE/NOTICE proposals and nine public development files. Its curated source ZIP contains 61 paths. The preview reproduces 135 public-repository regressions, has one initial main commit, and imports no predecessor refs, configured remotes, host templates or shared Git objects. Preparing those files does not apply the license or publish a repository.
+The original preview included 70 repository files. Its curated source ZIP included 61 paths. The preview passed 135 repository regressions. Those counts apply to that snapshot. The research directory and its review tools are excluded from the diagnostic source ZIP and wheel.
 
-The trusted release manifest now binds the complete source ZIP and wheel SHA-256, alongside their source-file and runtime inventories. The independent verifier rejects replacement assets even if side checksums are recomputed, as well as unsafe paths, extra files, duplicate records and unexpected dependencies. Its public regression suite exercises that boundary. Verify four downloaded assets from a trusted checkout before installation; obtain the manifest digest from the trusted Release record.
+The preview also exercised publication under different owner and publisher configurations. Those mechanical checks did not establish ownership. The [license record](../LICENSE_STATUS.md), [notice](../NOTICE) and [published prerelease](https://github.com/HALTSEAL/payment-control-lab/releases/tag/v0.2.0) describe the released Lab.
 
-The latest byte-pinned standalone and shared-shell developer candidates passed eight layouts each, with mobile, light/dark, print, enlarged text, keyboard and no-script checks. The website integrity verifier passed 3,039 checks; its exact approved public build remained unchanged. The website's own inspected hosted jobs ended without runner assignment or executed steps. The pinned browser checks also run in the lab's actual hosted workflow; read its result at the final source commit.
+The release manifest binds the source ZIP and wheel hashes alongside their file inventories. The verifier checks for changed assets, unsafe paths, duplicate records and unexpected dependencies. Obtain the manifest digest independently from the relevant release record before verifying a downloaded bundle.
 
-The HALTSEAL-branded first launch now supports a confirmed current owner or authorized publisher, with formation/assignment evidence required only for the new-assignee route. Mechanical fixtures verified direct-owner export without formation or an assignment, and verified that a separate publisher still needs copyright authority. Exact owner/publisher identities are bound to the Work schedule; named previews remain unlicensed. These fixtures are not actual rights evidence.
-
-Actual copyright/publication authority, public repository access, a GitHub Release and anonymous download/installation remain unconfirmed. HALTSEAL Inc. formation is a separate workstream. The default clean preview remains an unapplied private licensing draft, and public-license mode must refuse it. These checks do not establish production payment protection.
+The standalone and shared-shell website candidates passed eight local layouts each. The website integrity verifier passed 3,039 checks. See the historical hosted results below for the limits of these checks.
 
 ## Reproduce the core checks
 
@@ -65,8 +65,8 @@ The Python matrix runs on Linux 3.11–3.14 and Windows 3.12. A separate develop
 
 Read the [live Actions result](https://github.com/HALTSEAL/payment-control-lab/actions) for the exact commit. Local checks, hosted execution, and external customer reproduction are separate evidence categories. Browser tooling is installed only for development verification; users of the offline Python CLI do not need it.
 
-## Public-release preparation verification
+## Historical hosted results · October 3, 2026
 
-On October 3, 2026 the predecessor main commit [`728be69`](https://github.com/HALTSEAL/payment-control-lab/commit/728be69f057d09f4e2c35871c3a1fd8d85a8842d) passed all six [platform/report jobs](https://github.com/HALTSEAL/payment-control-lab/actions/runs/37140810002) and the [release-candidate job](https://github.com/HALTSEAL/payment-control-lab/actions/runs/37140809937). That hosted browser job also checked the pinned standalone website candidate from website main `09c9175`. These are actual hosted results, distinct from the local package-scope changes above. Read the live Actions result for the final commit before distributing it. A candidate artifact is not a public Release; licensing, Git-history review and anonymous access remain separate.
+On October 3, 2026 the predecessor main commit [`728be69`](https://github.com/HALTSEAL/payment-control-lab/commit/728be69f057d09f4e2c35871c3a1fd8d85a8842d) passed all six [platform/report jobs](https://github.com/HALTSEAL/payment-control-lab/actions/runs/37140810002) and the [release-candidate job](https://github.com/HALTSEAL/payment-control-lab/actions/runs/37140809937). That hosted browser job also checked the pinned standalone website candidate from website main `09c9175`. These results apply only to those commits. Check the current Actions results before relying on a later build.
 
-The website's own Quality and Live Edge jobs for `09c9175` ended without a runner assignment or any executed step. They are not recorded as passed. Its standalone/shared-shell developer candidate passed 16 local screen/print/enlarged-text layouts, theme controls, keyboard and no-script checks. The website route is still staged; those checks do not establish public deployment.
+The website's own Quality and Live Edge jobs for `09c9175` ended without a runner assignment or any executed step. They are not recorded as passed. Its standalone/shared-shell developer candidate passed 16 local screen/print/enlarged-text layouts, theme controls, keyboard and no-script checks. The route was staged at the time. Those checks did not establish public deployment.
