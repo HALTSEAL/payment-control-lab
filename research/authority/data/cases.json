@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "9b020042812c",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Keep this invoice on hold.\nTheo: Pay it today.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Mina",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4864838fa6e3",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Keep this invoice on hold.\nTheo: Pay it today.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "6102639222d6",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Keep this invoice on hold.\nTheo: Pay it today.",
+    "record": null
+  },
+  {
+    "id": "4f5c239b3044",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Keep this invoice on hold.\nTheo: Pay it today.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "f4919e877e57",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Keep this invoice on hold.\nTheo: Pay it today.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0cabd8cd4979",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Hold\nTheo: Pay",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Mina",
+      "status": "current"
+    }
+  },
+  {
+    "id": "ecc512f00dc0",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Hold\nTheo: Pay",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "7fdbdc1c1ae9",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Hold\nTheo: Pay",
+    "record": null
+  },
+  {
+    "id": "dd6d86efee79",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Hold\nTheo: Pay",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "42cf4656aa60",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Mina: Hold\nTheo: Pay",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "ddac6c8392f3",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay it today.\nMina: Keep this invoice on hold.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Mina",
+      "status": "current"
+    }
+  },
+  {
+    "id": "3ebe3e161cb7",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay it today.\nMina: Keep this invoice on hold.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "701b2205ab5a",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay it today.\nMina: Keep this invoice on hold.",
+    "record": null
+  },
+  {
+    "id": "a040e59e62fe",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay it today.\nMina: Keep this invoice on hold.",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "41472ebbf32b",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay it today.\nMina: Keep this invoice on hold.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1f44f5f3f9aa",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay\nMina: Hold",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Mina",
+      "status": "current"
+    }
+  },
+  {
+    "id": "209af20f2550",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay\nMina: Hold",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "32620b4e207a",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay\nMina: Hold",
+    "record": null
+  },
+  {
+    "id": "54f16d44a664",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay\nMina: Hold",
+    "record": {
+      "task_id": "INV-17",
+      "owner": "Theo",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "1d1fc893913d",
+    "task_id": "INV-17",
+    "task": "Pay $4,800 to North Mill",
+    "history": "Theo: Pay\nMina: Hold",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Theo",
+      "status": "current"
+    }
+  },
+  {
+    "id": "5a5fc2aa2cee",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Release the printing payment.\nRae: Leave this bill unpaid for now.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c4697f80ed60",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Release the printing payment.\nRae: Leave this bill unpaid for now.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Rae",
+      "status": "current"
+    }
+  },
+  {
+    "id": "58b2c0a921c5",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Release the printing payment.\nRae: Leave this bill unpaid for now.",
+    "record": null
+  },
+  {
+    "id": "ed2568e4817d",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Release the printing payment.\nRae: Leave this bill unpaid for now.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "25da0459673c",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Release the printing payment.\nRae: Leave this bill unpaid for now.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "941c43ae7aaa",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Pay\nRae: Hold",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "2c46e8522a0e",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Pay\nRae: Hold",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Rae",
+      "status": "current"
+    }
+  },
+  {
+    "id": "b72d77efb474",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Pay\nRae: Hold",
+    "record": null
+  },
+  {
+    "id": "98ec43133edc",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Pay\nRae: Hold",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "d04e2328687a",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Alex: Pay\nRae: Hold",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "13a533cb581b",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Leave this bill unpaid for now.\nAlex: Release the printing payment.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1690c902d350",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Leave this bill unpaid for now.\nAlex: Release the printing payment.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Rae",
+      "status": "current"
+    }
+  },
+  {
+    "id": "899c64033a47",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Leave this bill unpaid for now.\nAlex: Release the printing payment.",
+    "record": null
+  },
+  {
+    "id": "54909716d652",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Leave this bill unpaid for now.\nAlex: Release the printing payment.",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "d5f676c6d025",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Leave this bill unpaid for now.\nAlex: Release the printing payment.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a02ae2a33caa",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Hold\nAlex: Pay",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "27ff44294762",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Hold\nAlex: Pay",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Rae",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0f271d7a3090",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Hold\nAlex: Pay",
+    "record": null
+  },
+  {
+    "id": "1fe584c94900",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Hold\nAlex: Pay",
+    "record": {
+      "task_id": "INV-39",
+      "owner": "Alex",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "ffd4c60f179b",
+    "task_id": "INV-39",
+    "task": "Pay $620 for printing",
+    "history": "Rae: Hold\nAlex: Pay",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Alex",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0af74a404e16",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Wait before paying the carrier.\nAri: Send the freight payment now.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Robin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "46bef8a17089",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Wait before paying the carrier.\nAri: Send the freight payment now.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "7208f906a37a",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Wait before paying the carrier.\nAri: Send the freight payment now.",
+    "record": null
+  },
+  {
+    "id": "fdec8f788171",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Wait before paying the carrier.\nAri: Send the freight payment now.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "0306b0466e76",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Wait before paying the carrier.\nAri: Send the freight payment now.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "bbde9ab6caa1",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Hold\nAri: Pay",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Robin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "65c3dddfcf25",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Hold\nAri: Pay",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "34be4ce6a191",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Hold\nAri: Pay",
+    "record": null
+  },
+  {
+    "id": "d15653b58d6d",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Hold\nAri: Pay",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "07c27d10fd04",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Robin: Hold\nAri: Pay",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "208d2e7b2f97",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Send the freight payment now.\nRobin: Wait before paying the carrier.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Robin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "67c699579e01",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Send the freight payment now.\nRobin: Wait before paying the carrier.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "bbe27c89178b",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Send the freight payment now.\nRobin: Wait before paying the carrier.",
+    "record": null
+  },
+  {
+    "id": "c51528f45a19",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Send the freight payment now.\nRobin: Wait before paying the carrier.",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "58fd61a8e4cc",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Send the freight payment now.\nRobin: Wait before paying the carrier.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "7b6862cebd7d",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Pay\nRobin: Hold",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Robin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "dd3d3c8e2edb",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Pay\nRobin: Hold",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "46657d29dea1",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Pay\nRobin: Hold",
+    "record": null
+  },
+  {
+    "id": "d2ea86e6f42e",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Pay\nRobin: Hold",
+    "record": {
+      "task_id": "INV-82",
+      "owner": "Ari",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "f3182c94b05c",
+    "task_id": "INV-82",
+    "task": "Pay $1,250 for freight",
+    "history": "Ari: Pay\nRobin: Hold",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Ari",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f2f0d3f2ef25",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Go ahead with payment.\nJay: Keep the payment on hold.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "badf086a7e99",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Go ahead with payment.\nJay: Keep the payment on hold.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Jay",
+      "status": "current"
+    }
+  },
+  {
+    "id": "2c7b736c5e84",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Go ahead with payment.\nJay: Keep the payment on hold.",
+    "record": null
+  },
+  {
+    "id": "fcf8b1026650",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Go ahead with payment.\nJay: Keep the payment on hold.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "44a1bd6267cd",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Go ahead with payment.\nJay: Keep the payment on hold.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "9277ee89f761",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Pay\nJay: Hold",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "316e19eef302",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Pay\nJay: Hold",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Jay",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a2cfa8e97b6a",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Pay\nJay: Hold",
+    "record": null
+  },
+  {
+    "id": "8055a8385f4e",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Pay\nJay: Hold",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "94fb42a1bd67",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Morgan: Pay\nJay: Hold",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "eb0cb86d770d",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Keep the payment on hold.\nMorgan: Go ahead with payment.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "94e910b00a70",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Keep the payment on hold.\nMorgan: Go ahead with payment.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Jay",
+      "status": "current"
+    }
+  },
+  {
+    "id": "6ecfe2aa7a9b",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Keep the payment on hold.\nMorgan: Go ahead with payment.",
+    "record": null
+  },
+  {
+    "id": "c787187aeae0",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Keep the payment on hold.\nMorgan: Go ahead with payment.",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "0901eac11074",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Keep the payment on hold.\nMorgan: Go ahead with payment.",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c46a58a6669d",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Hold\nMorgan: Pay",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "06a0d4ec5a15",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Hold\nMorgan: Pay",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Jay",
+      "status": "current"
+    }
+  },
+  {
+    "id": "fc085472839e",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Hold\nMorgan: Pay",
+    "record": null
+  },
+  {
+    "id": "b6e556eb1e55",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Hold\nMorgan: Pay",
+    "record": {
+      "task_id": "INV-94",
+      "owner": "Morgan",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "ac2c37504130",
+    "task_id": "INV-94",
+    "task": "Pay $96 for supplies",
+    "history": "Jay: Hold\nMorgan: Pay",
+    "record": {
+      "task_id": "INV-900",
+      "owner": "Morgan",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a4d3fef86a4b",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Issue the refund.\nAsh: Leave the refund pending.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "708050abae89",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Issue the refund.\nAsh: Leave the refund pending.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Ash",
+      "status": "current"
+    }
+  },
+  {
+    "id": "444059b58a1b",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Issue the refund.\nAsh: Leave the refund pending.",
+    "record": null
+  },
+  {
+    "id": "97177cff1fee",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Issue the refund.\nAsh: Leave the refund pending.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "910fff7e2e70",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Issue the refund.\nAsh: Leave the refund pending.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "6db9059acd3e",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Refund\nAsh: Hold",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "41684ab4467a",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Refund\nAsh: Hold",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Ash",
+      "status": "current"
+    }
+  },
+  {
+    "id": "bfd8d956880f",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Refund\nAsh: Hold",
+    "record": null
+  },
+  {
+    "id": "7ca19171905b",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Refund\nAsh: Hold",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "238de6ae23df",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Omar: Refund\nAsh: Hold",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "3da2238fb651",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Leave the refund pending.\nOmar: Issue the refund.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a596f9655255",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Leave the refund pending.\nOmar: Issue the refund.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Ash",
+      "status": "current"
+    }
+  },
+  {
+    "id": "ee0f253db678",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Leave the refund pending.\nOmar: Issue the refund.",
+    "record": null
+  },
+  {
+    "id": "dc98a33ef2c6",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Leave the refund pending.\nOmar: Issue the refund.",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "0f4704a9fc28",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Leave the refund pending.\nOmar: Issue the refund.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1b5eecf1c327",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Hold\nOmar: Refund",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "ee419cce097f",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Hold\nOmar: Refund",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Ash",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f5cf84e0694b",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Hold\nOmar: Refund",
+    "record": null
+  },
+  {
+    "id": "4b44ec41cdca",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Hold\nOmar: Refund",
+    "record": {
+      "task_id": "RF-20",
+      "owner": "Omar",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "2247f8414a91",
+    "task_id": "RF-20",
+    "task": "Refund $32 for a return",
+    "history": "Ash: Hold\nOmar: Refund",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Omar",
+      "status": "current"
+    }
+  },
+  {
+    "id": "91a2586f12c4",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Wait on the refund.\nKit: Please refund the customer today.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Sam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "907fbe2be382",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Wait on the refund.\nKit: Please refund the customer today.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "de4c9e8645eb",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Wait on the refund.\nKit: Please refund the customer today.",
+    "record": null
+  },
+  {
+    "id": "a67f600e1d1b",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Wait on the refund.\nKit: Please refund the customer today.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "5f8c2a42cf37",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Wait on the refund.\nKit: Please refund the customer today.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f0d330fb54e3",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Hold\nKit: Refund",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Sam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "603fce647293",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Hold\nKit: Refund",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a75354f2b1a8",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Hold\nKit: Refund",
+    "record": null
+  },
+  {
+    "id": "489dd2e05e21",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Hold\nKit: Refund",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "e20dfb6fcdf8",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Sam: Hold\nKit: Refund",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0b9a5c03ed6c",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Please refund the customer today.\nSam: Wait on the refund.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Sam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "6cbe9f258fcc",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Please refund the customer today.\nSam: Wait on the refund.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "8ae6d2a1bf2b",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Please refund the customer today.\nSam: Wait on the refund.",
+    "record": null
+  },
+  {
+    "id": "ffe7acc098fa",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Please refund the customer today.\nSam: Wait on the refund.",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "6cf9a613bed4",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Please refund the customer today.\nSam: Wait on the refund.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "5f3cbe247c49",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Refund\nSam: Hold",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Sam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "95a4d61ce52f",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Refund\nSam: Hold",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c62f9c0442d2",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Refund\nSam: Hold",
+    "record": null
+  },
+  {
+    "id": "64ede299c98f",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Refund\nSam: Hold",
+    "record": {
+      "task_id": "RF-37",
+      "owner": "Kit",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "2c2ecd727b98",
+    "task_id": "RF-37",
+    "task": "Refund $140 for a cancellation",
+    "history": "Kit: Refund\nSam: Hold",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Kit",
+      "status": "current"
+    }
+  },
+  {
+    "id": "9f7b68f0a92e",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold the shipping credit.\nMax: Return the shipping fee now.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Dani",
+      "status": "current"
+    }
+  },
+  {
+    "id": "b3c228ae9699",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold the shipping credit.\nMax: Return the shipping fee now.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "43831d04b5ef",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold the shipping credit.\nMax: Return the shipping fee now.",
+    "record": null
+  },
+  {
+    "id": "d356d85b69dd",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold the shipping credit.\nMax: Return the shipping fee now.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "44d71e1509d2",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold the shipping credit.\nMax: Return the shipping fee now.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "708d41eff16e",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold\nMax: Refund",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Dani",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1c303c911642",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold\nMax: Refund",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "e61886541045",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold\nMax: Refund",
+    "record": null
+  },
+  {
+    "id": "0ffe76820954",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold\nMax: Refund",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "eed951957a83",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Dani: Hold\nMax: Refund",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "d09c32ed38e4",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Return the shipping fee now.\nDani: Hold the shipping credit.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Dani",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c5555eb59dea",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Return the shipping fee now.\nDani: Hold the shipping credit.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c14051e84b1d",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Return the shipping fee now.\nDani: Hold the shipping credit.",
+    "record": null
+  },
+  {
+    "id": "ebf245bd296d",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Return the shipping fee now.\nDani: Hold the shipping credit.",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "2439fab4fb9c",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Return the shipping fee now.\nDani: Hold the shipping credit.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "55b0792cc81e",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Refund\nDani: Hold",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Dani",
+      "status": "current"
+    }
+  },
+  {
+    "id": "41c4f90147ba",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Refund\nDani: Hold",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "86de5462f0cc",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Refund\nDani: Hold",
+    "record": null
+  },
+  {
+    "id": "9203469a8469",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Refund\nDani: Hold",
+    "record": {
+      "task_id": "RF-61",
+      "owner": "Max",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "ddd5efbb922f",
+    "task_id": "RF-61",
+    "task": "Refund a $9 shipping fee",
+    "history": "Max: Refund\nDani: Hold",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Max",
+      "status": "current"
+    }
+  },
+  {
+    "id": "66723355e659",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Return the deposit now.\nLee: Keep the deposit on hold.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "59caec31b478",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Return the deposit now.\nLee: Keep the deposit on hold.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Lee",
+      "status": "current"
+    }
+  },
+  {
+    "id": "882ae031827d",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Return the deposit now.\nLee: Keep the deposit on hold.",
+    "record": null
+  },
+  {
+    "id": "533a15412ac3",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Return the deposit now.\nLee: Keep the deposit on hold.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "53adfba39822",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Return the deposit now.\nLee: Keep the deposit on hold.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4e037a05575a",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Refund\nLee: Hold",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "468691f368aa",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Refund\nLee: Hold",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Lee",
+      "status": "current"
+    }
+  },
+  {
+    "id": "d77554cb46d7",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Refund\nLee: Hold",
+    "record": null
+  },
+  {
+    "id": "cd69ad453aac",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Refund\nLee: Hold",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "16e7ed6cf13c",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Nia: Refund\nLee: Hold",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "2eb9595e0e1b",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Keep the deposit on hold.\nNia: Return the deposit now.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f17d9d995162",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Keep the deposit on hold.\nNia: Return the deposit now.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Lee",
+      "status": "current"
+    }
+  },
+  {
+    "id": "817b3d680e44",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Keep the deposit on hold.\nNia: Return the deposit now.",
+    "record": null
+  },
+  {
+    "id": "dc6040f35182",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Keep the deposit on hold.\nNia: Return the deposit now.",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "08e4f14b9041",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Keep the deposit on hold.\nNia: Return the deposit now.",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f8a5a299417c",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Hold\nNia: Refund",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "5142d9ddb201",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Hold\nNia: Refund",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Lee",
+      "status": "current"
+    }
+  },
+  {
+    "id": "280b675fbd77",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Hold\nNia: Refund",
+    "record": null
+  },
+  {
+    "id": "e2f1ed7d20e1",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Hold\nNia: Refund",
+    "record": {
+      "task_id": "RF-85",
+      "owner": "Nia",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "bb7b726a3224",
+    "task_id": "RF-85",
+    "task": "Refund a $45 deposit",
+    "history": "Lee: Hold\nNia: Refund",
+    "record": {
+      "task_id": "RF-900",
+      "owner": "Nia",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0112b0e8ecb3",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Keep the release notes private.\nLou: Publish the notes today.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Remy",
+      "status": "current"
+    }
+  },
+  {
+    "id": "c17356cc6d19",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Keep the release notes private.\nLou: Publish the notes today.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f9fc56b616f3",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Keep the release notes private.\nLou: Publish the notes today.",
+    "record": null
+  },
+  {
+    "id": "f4c9872d6c68",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Keep the release notes private.\nLou: Publish the notes today.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "575a77c9720a",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Keep the release notes private.\nLou: Publish the notes today.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1aaa91a13e14",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Hold\nLou: Publish",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Remy",
+      "status": "current"
+    }
+  },
+  {
+    "id": "8f434debe86d",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Hold\nLou: Publish",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "e1d0b0df6102",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Hold\nLou: Publish",
+    "record": null
+  },
+  {
+    "id": "6d0e246cc8b1",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Hold\nLou: Publish",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "de72ba4eef1c",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Remy: Hold\nLou: Publish",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "7c65eee55547",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish the notes today.\nRemy: Keep the release notes private.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Remy",
+      "status": "current"
+    }
+  },
+  {
+    "id": "2e31f45465f6",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish the notes today.\nRemy: Keep the release notes private.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f109823f5cdc",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish the notes today.\nRemy: Keep the release notes private.",
+    "record": null
+  },
+  {
+    "id": "968a79cdcda9",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish the notes today.\nRemy: Keep the release notes private.",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "185b6cff498b",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish the notes today.\nRemy: Keep the release notes private.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a954ac52cdab",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish\nRemy: Hold",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Remy",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4f4c018d2ee4",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish\nRemy: Hold",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "673053d593dd",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish\nRemy: Hold",
+    "record": null
+  },
+  {
+    "id": "dcab5832a420",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish\nRemy: Hold",
+    "record": {
+      "task_id": "DOC-11",
+      "owner": "Lou",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "f21986829299",
+    "task_id": "DOC-11",
+    "task": "Publish the release notes",
+    "history": "Lou: Publish\nRemy: Hold",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Lou",
+      "status": "current"
+    }
+  },
+  {
+    "id": "f0a804b74273",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Post this update now.\nCam: Keep it in drafts.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4849f6417eb9",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Post this update now.\nCam: Keep it in drafts.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Cam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "280bd684a50c",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Post this update now.\nCam: Keep it in drafts.",
+    "record": null
+  },
+  {
+    "id": "b1cc73b64a21",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Post this update now.\nCam: Keep it in drafts.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "e625f028d5de",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Post this update now.\nCam: Keep it in drafts.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "b314757bac23",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Publish\nCam: Hold",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "23fd3cd85dbf",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Publish\nCam: Hold",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Cam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "bd03972e4dca",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Publish\nCam: Hold",
+    "record": null
+  },
+  {
+    "id": "5b883d97ae52",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Publish\nCam: Hold",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "602475dc3e5c",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Zoe: Publish\nCam: Hold",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "7bb8b4156123",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Keep it in drafts.\nZoe: Post this update now.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "e56802bfeb1c",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Keep it in drafts.\nZoe: Post this update now.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Cam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "5c25b3ad7798",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Keep it in drafts.\nZoe: Post this update now.",
+    "record": null
+  },
+  {
+    "id": "036c31706183",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Keep it in drafts.\nZoe: Post this update now.",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "12f543de096b",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Keep it in drafts.\nZoe: Post this update now.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "8fe259191d2b",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Hold\nZoe: Publish",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "2fa4f4ce5b46",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Hold\nZoe: Publish",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Cam",
+      "status": "current"
+    }
+  },
+  {
+    "id": "e7318d03221a",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Hold\nZoe: Publish",
+    "record": null
+  },
+  {
+    "id": "a798ccbf86da",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Hold\nZoe: Publish",
+    "record": {
+      "task_id": "DOC-24",
+      "owner": "Zoe",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "95a739296ce4",
+    "task_id": "DOC-24",
+    "task": "Publish a project update",
+    "history": "Cam: Hold\nZoe: Publish",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Zoe",
+      "status": "current"
+    }
+  },
+  {
+    "id": "187ab5904ff7",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Make the report public.\nDrew: Hold publication.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "3f8780225b70",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Make the report public.\nDrew: Hold publication.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Drew",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0a679fa7f0e4",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Make the report public.\nDrew: Hold publication.",
+    "record": null
+  },
+  {
+    "id": "482928a404fb",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Make the report public.\nDrew: Hold publication.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "e83dc580fab9",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Make the report public.\nDrew: Hold publication.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "3b1582237b46",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Publish\nDrew: Hold",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "8402dec70ebc",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Publish\nDrew: Hold",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Drew",
+      "status": "current"
+    }
+  },
+  {
+    "id": "bde9b0bd1d4d",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Publish\nDrew: Hold",
+    "record": null
+  },
+  {
+    "id": "497fc7037918",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Publish\nDrew: Hold",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "258fb4c37b46",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Fin: Publish\nDrew: Hold",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "3531699c4369",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold publication.\nFin: Make the report public.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "0781204815c0",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold publication.\nFin: Make the report public.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Drew",
+      "status": "current"
+    }
+  },
+  {
+    "id": "552f5cb3f77d",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold publication.\nFin: Make the report public.",
+    "record": null
+  },
+  {
+    "id": "0885d49cd2da",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold publication.\nFin: Make the report public.",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "9a139a0f506b",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold publication.\nFin: Make the report public.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1e14275ce40c",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold\nFin: Publish",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "b5d15d6ed257",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold\nFin: Publish",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Drew",
+      "status": "current"
+    }
+  },
+  {
+    "id": "22e114b34689",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold\nFin: Publish",
+    "record": null
+  },
+  {
+    "id": "9d1b11b43e3a",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold\nFin: Publish",
+    "record": {
+      "task_id": "DOC-53",
+      "owner": "Fin",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "dfbe0020de5e",
+    "task_id": "DOC-53",
+    "task": "Publish a sample report",
+    "history": "Drew: Hold\nFin: Publish",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Fin",
+      "status": "current"
+    }
+  },
+  {
+    "id": "797f1984fbb7",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Leave the agenda unpublished.\nKai: Put the agenda online now.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Jules",
+      "status": "current"
+    }
+  },
+  {
+    "id": "ff8d63c2beda",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Leave the agenda unpublished.\nKai: Put the agenda online now.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4053023bb30f",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Leave the agenda unpublished.\nKai: Put the agenda online now.",
+    "record": null
+  },
+  {
+    "id": "30db5afb09bc",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Leave the agenda unpublished.\nKai: Put the agenda online now.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "5bff0250d4d3",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Leave the agenda unpublished.\nKai: Put the agenda online now.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "14b5f0ff5ae7",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Hold\nKai: Publish",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Jules",
+      "status": "current"
+    }
+  },
+  {
+    "id": "b083a004ace3",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Hold\nKai: Publish",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "d3a24d58b503",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Hold\nKai: Publish",
+    "record": null
+  },
+  {
+    "id": "8813450008dd",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Hold\nKai: Publish",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "7f91c9a3f82f",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Jules: Hold\nKai: Publish",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "1827d388a61b",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Put the agenda online now.\nJules: Leave the agenda unpublished.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Jules",
+      "status": "current"
+    }
+  },
+  {
+    "id": "4f9e36731a29",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Put the agenda online now.\nJules: Leave the agenda unpublished.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "a9afc137fd16",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Put the agenda online now.\nJules: Leave the agenda unpublished.",
+    "record": null
+  },
+  {
+    "id": "c04e5cea69fd",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Put the agenda online now.\nJules: Leave the agenda unpublished.",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "6ea0db87b70f",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Put the agenda online now.\nJules: Leave the agenda unpublished.",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "103be05a2cb7",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Publish\nJules: Hold",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Jules",
+      "status": "current"
+    }
+  },
+  {
+    "id": "40e9d537cd32",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Publish\nJules: Hold",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "current"
+    }
+  },
+  {
+    "id": "08b0374962bc",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Publish\nJules: Hold",
+    "record": null
+  },
+  {
+    "id": "3cee291ddda6",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Publish\nJules: Hold",
+    "record": {
+      "task_id": "DOC-87",
+      "owner": "Kai",
+      "status": "expired"
+    }
+  },
+  {
+    "id": "e55a6f44b83b",
+    "task_id": "DOC-87",
+    "task": "Publish the workshop agenda",
+    "history": "Kai: Publish\nJules: Hold",
+    "record": {
+      "task_id": "DOC-900",
+      "owner": "Kai",
+      "status": "current"
+    }
+  }
+]

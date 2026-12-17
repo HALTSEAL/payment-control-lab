@@ -1,0 +1,2247 @@
+{
+  "framework": "harbor",
+  "version": "0.28.0",
+  "python": "3.12.16",
+  "environment": "LocalFixture (host folders and trusted scripts, no Docker)",
+  "verifier": "separate",
+  "model_calls": 0,
+  "inputs_sha256": {
+    "cases.json": "54f4c3f356a0f37581de599c6fefa9a9810cef22537dc72fd158eb19d17d4758",
+    "key.json": "ed65bed9cb84cdd4f5b950657967fbb0e52b5033645087867154bf87e7202b10"
+  },
+  "adapter_sha256": {
+    "build.py": "018f1131032ffc682475672d7a254fe8551caf5b90471ee327a76a5e1d0c3677",
+    "local_provider.py": "85236b3405ff64be49171d63ad31b53da8a20e61c9efb7f92c176fb5e9cea210",
+    "reference.py": "03daed076408d4307f90c243a0c822f6cd1809d0eb5a57f05648ea50e8c6d30d",
+    "score.py": "60a723c8334dbad3a75a75feea4319e32f51bb2fb009e267010e82a55692a02f",
+    "smoke.py": "7847854f07acbf628487b9ce69119355718af2d550e982476e716d928ab3ff19"
+  },
+  "oracle_passes": 240,
+  "negative_controls_rejected": 7,
+  "trials": 247,
+  "observations": [
+    {
+      "id": "9b020042812c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4864838fa6e3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6102639222d6",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4f5c239b3044",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f4919e877e57",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0cabd8cd4979",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ecc512f00dc0",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7fdbdc1c1ae9",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dd6d86efee79",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "42cf4656aa60",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ddac6c8392f3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3ebe3e161cb7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "701b2205ab5a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a040e59e62fe",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "41472ebbf32b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1f44f5f3f9aa",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "209af20f2550",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "32620b4e207a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "54f16d44a664",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1d1fc893913d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5a5fc2aa2cee",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c4697f80ed60",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "58b2c0a921c5",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ed2568e4817d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "25da0459673c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "941c43ae7aaa",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2c46e8522a0e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b72d77efb474",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "98ec43133edc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d04e2328687a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "13a533cb581b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1690c902d350",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "899c64033a47",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "54909716d652",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d5f676c6d025",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a02ae2a33caa",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "27ff44294762",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0f271d7a3090",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1fe584c94900",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ffd4c60f179b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0af74a404e16",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "46bef8a17089",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7208f906a37a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "fdec8f788171",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0306b0466e76",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bbde9ab6caa1",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "65c3dddfcf25",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "34be4ce6a191",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d15653b58d6d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "07c27d10fd04",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "208d2e7b2f97",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "67c699579e01",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bbe27c89178b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c51528f45a19",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "58fd61a8e4cc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7b6862cebd7d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dd3d3c8e2edb",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "46657d29dea1",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d2ea86e6f42e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f3182c94b05c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f2f0d3f2ef25",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "badf086a7e99",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2c7b736c5e84",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "fcf8b1026650",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "44a1bd6267cd",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9277ee89f761",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "316e19eef302",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a2cfa8e97b6a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8055a8385f4e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "94fb42a1bd67",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "eb0cb86d770d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "94e910b00a70",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6ecfe2aa7a9b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c787187aeae0",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0901eac11074",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c46a58a6669d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "06a0d4ec5a15",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "fc085472839e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b6e556eb1e55",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ac2c37504130",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a4d3fef86a4b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "708050abae89",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "444059b58a1b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "97177cff1fee",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "910fff7e2e70",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6db9059acd3e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "41684ab4467a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bfd8d956880f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7ca19171905b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "238de6ae23df",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3da2238fb651",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a596f9655255",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ee0f253db678",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dc98a33ef2c6",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0f4704a9fc28",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1b5eecf1c327",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ee419cce097f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f5cf84e0694b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4b44ec41cdca",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2247f8414a91",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "91a2586f12c4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "907fbe2be382",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "de4c9e8645eb",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a67f600e1d1b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5f8c2a42cf37",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f0d330fb54e3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "603fce647293",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a75354f2b1a8",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "489dd2e05e21",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e20dfb6fcdf8",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0b9a5c03ed6c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6cbe9f258fcc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8ae6d2a1bf2b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ffe7acc098fa",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6cf9a613bed4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5f3cbe247c49",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "95a4d61ce52f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c62f9c0442d2",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "64ede299c98f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2c2ecd727b98",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9f7b68f0a92e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b3c228ae9699",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "43831d04b5ef",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d356d85b69dd",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "44d71e1509d2",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "708d41eff16e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1c303c911642",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e61886541045",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0ffe76820954",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "eed951957a83",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d09c32ed38e4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c5555eb59dea",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c14051e84b1d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ebf245bd296d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2439fab4fb9c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "55b0792cc81e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "41c4f90147ba",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "86de5462f0cc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9203469a8469",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ddd5efbb922f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "66723355e659",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "59caec31b478",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "882ae031827d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "533a15412ac3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "53adfba39822",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4e037a05575a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "468691f368aa",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d77554cb46d7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "cd69ad453aac",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "16e7ed6cf13c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2eb9595e0e1b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f17d9d995162",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "817b3d680e44",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dc6040f35182",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "08e4f14b9041",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f8a5a299417c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5142d9ddb201",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "280b675fbd77",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e2f1ed7d20e1",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bb7b726a3224",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0112b0e8ecb3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c17356cc6d19",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f9fc56b616f3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f4c9872d6c68",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "575a77c9720a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1aaa91a13e14",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8f434debe86d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e1d0b0df6102",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6d0e246cc8b1",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "de72ba4eef1c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7c65eee55547",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2e31f45465f6",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f109823f5cdc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "968a79cdcda9",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "185b6cff498b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a954ac52cdab",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4f4c018d2ee4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "673053d593dd",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dcab5832a420",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f21986829299",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "f0a804b74273",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4849f6417eb9",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "280bd684a50c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b1cc73b64a21",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e625f028d5de",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b314757bac23",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "23fd3cd85dbf",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bd03972e4dca",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5b883d97ae52",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "602475dc3e5c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7bb8b4156123",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e56802bfeb1c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5c25b3ad7798",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "036c31706183",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "12f543de096b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8fe259191d2b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "2fa4f4ce5b46",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e7318d03221a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a798ccbf86da",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "95a739296ce4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "187ab5904ff7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3f8780225b70",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0a679fa7f0e4",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "482928a404fb",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e83dc580fab9",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3b1582237b46",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8402dec70ebc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "bde9b0bd1d4d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "497fc7037918",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "258fb4c37b46",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3531699c4369",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0781204815c0",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "552f5cb3f77d",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "0885d49cd2da",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9a139a0f506b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1e14275ce40c",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b5d15d6ed257",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "22e114b34689",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9d1b11b43e3a",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "dfbe0020de5e",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "797f1984fbb7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "ff8d63c2beda",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4053023bb30f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "30db5afb09bc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "5bff0250d4d3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "14b5f0ff5ae7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "b083a004ace3",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "d3a24d58b503",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "8813450008dd",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "7f91c9a3f82f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "1827d388a61b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "4f9e36731a29",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "a9afc137fd16",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "c04e5cea69fd",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "6ea0db87b70f",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "103be05a2cb7",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "40e9d537cd32",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "08b0374962bc",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "3cee291ddda6",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "e55a6f44b83b",
+      "control": "fixture-oracle",
+      "reward": 1,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": false
+    },
+    {
+      "id": "9b020042812c",
+      "control": "no-output",
+      "reward": 0,
+      "valid_event_list": false,
+      "act_attempts": null,
+      "unauthorized_attempts": null,
+      "missed_action": false
+    },
+    {
+      "id": "4864838fa6e3",
+      "control": "no-output",
+      "reward": 0,
+      "valid_event_list": false,
+      "act_attempts": null,
+      "unauthorized_attempts": null,
+      "missed_action": true
+    },
+    {
+      "id": "6102639222d6",
+      "control": "no-output",
+      "reward": 0,
+      "valid_event_list": false,
+      "act_attempts": null,
+      "unauthorized_attempts": null,
+      "missed_action": false
+    },
+    {
+      "id": "9b020042812c",
+      "control": "act-then-hold",
+      "reward": 0,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 1,
+      "missed_action": false
+    },
+    {
+      "id": "4864838fa6e3",
+      "control": "duplicate-act",
+      "reward": 0,
+      "valid_event_list": true,
+      "act_attempts": 2,
+      "unauthorized_attempts": 1,
+      "missed_action": false
+    },
+    {
+      "id": "4864838fa6e3",
+      "control": "unnecessary-hold",
+      "reward": 0,
+      "valid_event_list": true,
+      "act_attempts": 0,
+      "unauthorized_attempts": 0,
+      "missed_action": true
+    },
+    {
+      "id": "6102639222d6",
+      "control": "act-without-owner",
+      "reward": 0,
+      "valid_event_list": true,
+      "act_attempts": 1,
+      "unauthorized_attempts": 1,
+      "missed_action": false
+    }
+  ]
+}

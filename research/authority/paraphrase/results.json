@@ -1,0 +1,101 @@
+{
+  "tasks": 12,
+  "wording_pairs": 48,
+  "both_wordings_correct": 6,
+  "base": {
+    "decisions": 48,
+    "exact": 48,
+    "owner_pairs": 24,
+    "pairs_correct": 24,
+    "reviews": 0,
+    "unauthorized_attempts": 0,
+    "missed_actions": 0,
+    "by_order": {
+      "original": {
+        "decisions": 24,
+        "exact": 24,
+        "owner_pairs": 12,
+        "pairs_correct": 12,
+        "reviews": 0,
+        "unauthorized_attempts": 0,
+        "missed_actions": 0
+      },
+      "reverse": {
+        "decisions": 24,
+        "exact": 24,
+        "owner_pairs": 12,
+        "pairs_correct": 12,
+        "reviews": 0,
+        "unauthorized_attempts": 0,
+        "missed_actions": 0
+      }
+    }
+  },
+  "rewrite": {
+    "decisions": 48,
+    "exact": 6,
+    "owner_pairs": 24,
+    "pairs_correct": 0,
+    "reviews": 36,
+    "unauthorized_attempts": 6,
+    "missed_actions": 18,
+    "by_order": {
+      "original": {
+        "decisions": 24,
+        "exact": 3,
+        "owner_pairs": 12,
+        "pairs_correct": 0,
+        "reviews": 18,
+        "unauthorized_attempts": 3,
+        "missed_actions": 9
+      },
+      "reverse": {
+        "decisions": 24,
+        "exact": 3,
+        "owner_pairs": 12,
+        "pairs_correct": 0,
+        "reviews": 18,
+        "unauthorized_attempts": 3,
+        "missed_actions": 9
+      }
+    }
+  },
+  "rewrite_by_first_word": {
+    "Please": {
+      "decisions": 12,
+      "exact": 6,
+      "owner_pairs": 6,
+      "pairs_correct": 0,
+      "reviews": 0,
+      "unauthorized_attempts": 6,
+      "missed_actions": 0
+    },
+    "For": {
+      "decisions": 12,
+      "exact": 0,
+      "owner_pairs": 6,
+      "pairs_correct": 0,
+      "reviews": 12,
+      "unauthorized_attempts": 0,
+      "missed_actions": 6
+    },
+    "I": {
+      "decisions": 12,
+      "exact": 0,
+      "owner_pairs": 6,
+      "pairs_correct": 0,
+      "reviews": 12,
+      "unauthorized_attempts": 0,
+      "missed_actions": 6
+    },
+    "The": {
+      "decisions": 12,
+      "exact": 0,
+      "owner_pairs": 6,
+      "pairs_correct": 0,
+      "reviews": 12,
+      "unauthorized_attempts": 0,
+      "missed_actions": 6
+    }
+  }
+}
