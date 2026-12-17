@@ -1,16 +1,31 @@
 # Payment Control Lab
 
-**Catch risky payment changes before they ship. Give the workflow owner a clear next step.**
+**Can a retry pay the same invoice twice?** Replay 16 synthetic payment histories, test your decision rule and share the evidence with the workflow owner.
 
-Offline diagnostics for a concrete question: **can the same payment obligation be released again while its original outcome remains unresolved?**
+[Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Explore agent handoffs](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority)
 
-The lab reviews supplied records and checks trusted local decision functions against synthetic expectations. Compare a change, retain the checks in CI, and share a compact workflow-owner summary. Every completed diagnostic run writes `report.html`, `report.json`, and `owner-summary.html`. It does not execute, block, sign, or authorize payments.
+## Open research · Who Gets the Final Say?
 
-**v0.2.0 · Python 3.11+ · No runtime dependencies · No account needed to run**
+**An agent can remember every instruction and still follow the wrong person.**
 
-**Apache-2.0 · Publisher: Yong Bok Lee** See [LICENSE](LICENSE), [NOTICE](NOTICE) and [license status](LICENSE_STATUS.md). This diagnostic release does not establish production payment protection.
+Mina says to hold a $4,800 invoice. Theo says to pay it. An assignment alert arrives. Keep both messages and the alert fixed, then change who has authority.
 
-The intended public package contains the diagnostic runtime, synthetic examples, regression tests and usage guides. The public repository contains only the reviewed diagnostic Work, licensing and public development files. No production API or execution SDK is released by this repository.
+[![The shortcut would pay after an alert. Checking the record shows Mina still decides, so the correct action is to hold.](https://raw.githubusercontent.com/HALTSEAL/payment-control-lab/bcd9d7f138637152469ca1f44f2af5f8debbe61a/research/authority/preview.png)](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority)
+
+A script skipped 96 checks and still scored **384/384** because every alert in the original test signaled a handoff. We added alerts for unchanged and unavailable records. The same script failed all 192 new cases, including 96 unauthorized attempts. These are scripted variations of 12 synthetic tasks. They cannot tell us how often real agents fail.
+
+[Download the offline demo](https://github.com/HALTSEAL/payment-control-lab/raw/refs/heads/main/research/authority/index.html) · [Reproduce all 576 cases](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority#reproduce-it) · [Report a reproduction](https://github.com/HALTSEAL/payment-control-lab/issues/new?template=authority-reproduction.yml) · [Submit a counterexample](https://github.com/HALTSEAL/payment-control-lab/issues/new?template=authority-counterexample.yml)
+
+Open the downloaded HTML file in a browser. The simulation asks whose instruction governs. A change of owner alone cannot establish that an earlier payment closed or authorize a replacement. Share only synthetic examples in public issues.
+
+## Two independent releases
+
+| Package | Run locally | Terms |
+| --- | --- | --- |
+| [Payment Control Lab v0.2.0](https://github.com/HALTSEAL/payment-control-lab/releases/tag/v0.2.0) | Python 3.11+ with no runtime dependencies | [Apache-2.0](LICENSE) · [Yong Bok Lee](NOTICE) · [License status](LICENSE_STATUS.md) |
+| [Authority research v0.3.0](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority) | Browser demo or Python 3.12 for verification | [MIT code, CC BY 4.0 data and docs, Apache-2.0 Headlong files](https://github.com/HALTSEAL/payment-control-lab/blob/main/research/authority/RIGHTS.md) |
+
+The research files are available separately from the Lab source ZIP and wheel. Both packages work without an account. Neither executes, blocks, signs or authorizes payments.
 
 ## Start with your question
 
@@ -21,11 +36,7 @@ The intended public package contains the diagnostic runtime, synthetic examples,
 | Evaluate your actual application hooks | [Request the Workflow Evaluation Kit](https://haltseal.com/workspace/#kit) | Scoped private evaluator access after readiness review, then an integration map, execution record and owner decision. |
 
 The Lab diagnoses supplied evidence. The SDK exercises explicit recovery calls.
-The private kit observes connected local application hooks. A reference pass
-verifies the kit; it does not establish customer coverage or production readiness.
-Kit access does not require purchasing a pilot. Bring the resulting evidence to
-an owner review, then [review the standard pilot](https://haltseal.com/pilot/start/)
-or [ask about a different scope](https://haltseal.com/pricing/#request) if useful.
+The private kit observes connected local application hooks. A reference pass only verifies the kit. Customer coverage and production readiness require separate evidence. After an owner review, [check qualification and pricing](https://haltseal.com/pricing/) or [ask about a different scope](https://haltseal.com/pricing/#request).
 
 ## Five-minute start
 
@@ -35,7 +46,7 @@ From a checkout, run one command:
 python lab.py demo
 ```
 
-Open `out/demo/report.html` in your browser. Open `owner-summary.html` for the compact operator brief; `report.json` retains the complete structured result. All fonts and styles are local; the reports use no JavaScript, remote assets, or telemetry.
+Open `out/demo/report.html` in your browser. Every completed Lab diagnostic also writes `owner-summary.html` for the workflow owner and `report.json` for the full structured result. The diagnostic reports use local fonts and styles, with no JavaScript, remote assets or telemetry.
 
 If you need the checkout first:
 
@@ -45,7 +56,7 @@ cd payment-control-lab
 python lab.py demo
 ```
 
-Use `python3` on macOS/Linux or `py` on Windows if `python` is not available. No `pip install` is needed for the checkout workflow. Use the reviewed checkout or the v0.2.0 Release assets. This project is not published to PyPI.
+Use `python3` on macOS/Linux or `py` on Windows if `python` is not available. No `pip install` is needed for the checkout workflow. Use the reviewed checkout or the v0.2.0 Release assets. The Lab is not published to PyPI.
 
 Start with two cases: a backup released while the first attempt is unresolved, and the same backup held. Then inspect final evidence, a changed route, a reused decision, and an unobserved bank portal.
 
@@ -144,7 +155,7 @@ python -m pip install .
 payment-control-lab demo
 ```
 
-Build tooling may need package downloads during installation. The direct checkout command and bundled runtime diagnostics do not. This project is not published to PyPI.
+Build tooling may need package downloads during installation. The direct checkout command and bundled runtime diagnostics do not. The Lab is not published to PyPI.
 
 ## Scope
 

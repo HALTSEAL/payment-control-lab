@@ -1,0 +1,45 @@
+name: Propose an authority counterexample
+description: Show how one changed fact should affect a shared agent's decision.
+title: "[Authority case] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Study assumptions and scoring](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority#why-a-perfect-score-was-misleading)
+
+        This issue will be public. Use a fictional scenario and invented identifiers. Never include real payment data, customer details, credentials or private code.
+  - type: textarea
+    id: first
+    attributes:
+      label: First scenario
+      description: Who gives each instruction, who currently decides and what can the agent actually observe?
+      placeholder: "Mina says hold. Theo says pay. An alert arrives. The current record still names Mina."
+    validations:
+      required: true
+  - type: textarea
+    id: second
+    attributes:
+      label: Change one fact
+      description: Keep everything else fixed. What is different in the second scenario?
+    validations:
+      required: true
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Expected decisions and governing rule
+      description: |
+        Give both expected actions and explain why they differ or stay the same. Does your example reveal a scoring problem, or does it require a different policy such as fresh approval after reassignment?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did you observe?
+      description: If you ran the example, include the study version, steps and simulated attempts. Distinguish a proposed test from one you ran.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public data check
+      options:
+        - label: I used only synthetic examples and removed sensitive information.
+          required: true
