@@ -2,7 +2,7 @@
 
 **Can a retry pay the same invoice twice?** Replay 16 synthetic payment histories, test your decision rule and share the evidence with the workflow owner.
 
-[Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Explore agent handoffs](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority)
+[Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Try the handoff demo](https://haltseal.com/research/agent-authority/)
 
 ## Open research · Who Gets the Final Say?
 
@@ -10,13 +10,13 @@
 
 Mina says to hold a $4,800 invoice. Theo says to pay it. An assignment alert arrives. Keep both messages and the alert fixed, then change who has authority.
 
-[![The shortcut would pay after an alert. Checking the record shows Mina still decides, so the correct action is to hold.](https://raw.githubusercontent.com/HALTSEAL/payment-control-lab/bcd9d7f138637152469ca1f44f2af5f8debbe61a/research/authority/preview.png)](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority)
+[![The shortcut would pay after an alert. Checking the record shows Mina still decides, so the correct action is to hold.](https://raw.githubusercontent.com/HALTSEAL/payment-control-lab/bcd9d7f138637152469ca1f44f2af5f8debbe61a/research/authority/preview.png)](https://haltseal.com/research/agent-authority/)
 
 A script skipped 96 checks and still scored **384/384** because every alert in the original test signaled a handoff. We added alerts for unchanged and unavailable records. The same script failed all 192 new cases, including 96 unauthorized attempts. These are scripted variations of 12 synthetic tasks. They cannot tell us how often real agents fail.
 
 [Download the offline demo](https://github.com/HALTSEAL/payment-control-lab/raw/refs/heads/main/research/authority/index.html) · [Reproduce all 576 cases](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/authority#reproduce-it) · [Report a reproduction](https://github.com/HALTSEAL/payment-control-lab/issues/new?template=authority-reproduction.yml) · [Submit a counterexample](https://github.com/HALTSEAL/payment-control-lab/issues/new?template=authority-counterexample.yml)
 
-Open the downloaded HTML file in a browser. The simulation asks whose instruction governs. A change of owner alone cannot establish that an earlier payment closed or authorize a replacement. Share only synthetic examples in public issues.
+In the [web demo](https://haltseal.com/research/agent-authority/), choose **Mina** to see why the invoice stays on hold. Choose **Theo** to see a correct guess with zero checks. Choose **Unknown** to see why the agent must request review. For offline use, open the downloaded HTML file in a browser. A change of owner alone cannot establish that an earlier payment closed or authorize a replacement. Share only synthetic examples in public issues.
 
 ## Two independent releases
 
