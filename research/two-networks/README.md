@@ -34,11 +34,11 @@ The result should show these two paths.
 | 01 | A accepted → B held → B refused | Arc 1 + Solana 0 |
 | 02 | A accepted → B held → B held → A accepted → B held → B refused | Arc 0 + Solana 1 |
 
-**What would change the conclusion?** A second signature in the first Solana interval, a recipient balance that disagrees with a receipt, an approval bound to another failure or a second winning request would invalidate the reported result. The tests alter copies and exercise the checks beneath the fixed digest.
+**What would change the conclusion?** The first Solana interval should have no new signatures on the three monitored accounts. The second should add the same single signature on each. Any departure requires investigation. A balance that disagrees with a receipt, an approval bound to another failure or a second winning request would also invalidate the reported result. The tests alter copies and exercise the checks beneath the fixed digest.
 
 - [Offline verifier](verify.mjs) checks this exact pair, its signed requests and approvals, the process handoff, selected registry fields, reservations, transaction references, recorded transfers and balances. It also verifies the signed Solana message. It does not independently establish Arc consensus or prove inclusion in either ledger.
 - [Live reader](live.mjs) first verifies the files. It then asks Arc Testnet via dRPC for receipts, transactions, balances and nonces. It queries Solana Devnet for the finalized parsed transfer and histories of both token accounts and the fee payer. These reads rely on public RPC providers. A timeout, reset, missing history or mismatch yields **no live verdict** and a nonzero exit. An offline pass cannot replace a live check.
-- **Pair SHA-256** is `c525082ec307414f54aded33bb7d8164b6d98872361b52e09750dcae096dc4e7`. Hash the compact JSON array of the two signed envelopes, original first, with no final newline. Keep the exact integer spellings. Compare with a copy you retained independently. The embedded test keys alone cannot authenticate the publisher.
+- **Pair SHA-256** is `c525082ec307414f54aded33bb7d8164b6d98872361b52e09750dcae096dc4e7`. Strip the final newline from each file. Join the original and replacement bytes, in that order, with a single comma and wrap them in square brackets. Hash those bytes without a trailing newline. Preserve every numeric spelling, including large integers and decimals such as `19.0` and `1.0`. Compare with a copy you retained independently. The embedded test keys alone cannot authenticate the publisher.
 
 ## What happened on the host
 
