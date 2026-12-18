@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-18T19:00:25.624Z",
+  "reader": "HALTSEAL Payment Control Lab / public RPC check",
+  "sources": [
+    "https://arc-testnet.drpc.org/",
+    "https://api.devnet.solana.com"
+  ],
+  "cases": [
+    {
+      "case": "original",
+      "id": "HS_b0ac81c816c7402cae23661acf3ea87d",
+      "payload_sha256": "ac19d3144fee1ce5d1a09cf1c1419e3d8c7f95cea4844f93c555ead29b4984fb",
+      "arc": {
+        "hash": "0xba0fe8209ac6ff26e431170e5bb6e1c369dd89d1e3dc294bf3de3604b9732cef",
+        "block": 78023293,
+        "window": [
+          78023201,
+          78023334
+        ],
+        "status": 1,
+        "nonce_delta": 1,
+        "fee_wei": "1861700000000000",
+        "recipient_wei": "1000000000000000000",
+        "credited_micro": 1000000
+      },
+      "solana": {
+        "window": [
+          534514993,
+          534515255
+        ],
+        "signature": null,
+        "slot": null,
+        "new_signatures_per_account": 0,
+        "credited_micro": 0
+      },
+      "total_micro": 1000000,
+      "total_test_USDC": 1
+    },
+    {
+      "case": "replacement",
+      "id": "HS_41cbefd26cbc4a6988b7fc40499e89e4",
+      "payload_sha256": "a804c5ce447ababb8a5b67fa4988f0e9832ac226efc1d46fafd0b2cb7827e8ad",
+      "arc": {
+        "hash": "0x2cae68733f8052f23f7160ef61264637b857b07effc98d1459ff9167b01686e5",
+        "block": 78023513,
+        "window": [
+          78023437,
+          78023659
+        ],
+        "status": 0,
+        "nonce_delta": 1,
+        "fee_wei": "625000000000000",
+        "recipient_wei": "0",
+        "credited_micro": 0
+      },
+      "solana": {
+        "window": [
+          534515442,
+          534515936
+        ],
+        "signature": "299Q8HqrTRXXhvrxK3wN6oTnN6Wy2pAuFRnodzwHedH6Y5x98ubLPpxLNpFYp6BXDzfw7vciquh8c8eFGuGnVYRf",
+        "slot": 534515881,
+        "new_signatures_per_account": 1,
+        "credited_micro": 1000000
+      },
+      "total_micro": 1000000,
+      "total_test_USDC": 1
+    }
+  ],
+  "scope": "Two separate signed test cases, designated wallets and token accounts, bounded finalized windows. RPC observations and embedded keys do not authenticate the operators."
+}

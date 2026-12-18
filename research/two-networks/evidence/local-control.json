@@ -1,0 +1,46 @@
+{
+  "scope": "Synthetic local policy test. Five copies of one SQLite journal. No public ledger reads or transfers.",
+  "controller_sha256": "8d21e1978c9e53bc76b8a6d4ac01577f70604fc120af074eb3f330101d954cb1",
+  "same_signed_proposal_bytes": true,
+  "same_signed_request_bytes": true,
+  "cases": [
+    {
+      "condition": "unresolved",
+      "activation": "rejected",
+      "pre_request_phase": "UNKNOWN",
+      "decision": "HOLD",
+      "new_slots": 0
+    },
+    {
+      "condition": "different_failure_digest",
+      "activation": "rejected",
+      "pre_request_phase": "CLOSED",
+      "decision": "HOLD",
+      "new_slots": 0
+    },
+    {
+      "condition": "matching_failure_not_activated",
+      "activation": "not_attempted",
+      "pre_request_phase": "CLOSED",
+      "decision": "HOLD",
+      "new_slots": 0
+    },
+    {
+      "condition": "matching_failure_activated",
+      "activation": "accepted",
+      "pre_request_phase": "READY",
+      "decision": "ACCEPT",
+      "new_slots": 1
+    },
+    {
+      "condition": "already_paid",
+      "activation": "rejected",
+      "pre_request_phase": "PAID",
+      "decision": "REFUSE",
+      "new_slots": 0
+    }
+  ],
+  "replacement_dispatches": 0,
+  "limit": "A trusted caller supplies synthetic outcomes. The test exercises activation and reservation, not receipt verification or settlement.",
+  "status": "PASS"
+}

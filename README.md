@@ -4,6 +4,16 @@
 
 [Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Try the handoff demo](https://haltseal.com/research/agent-authority/)
 
+## One Invoice. Two Agents. Two Networks.
+
+**Agent A lost the reply on Arc. Could Agent B pay the same invoice on Solana?**
+
+In one test, Arc paid and the host refused a replacement. In a separate test, Arc failed and two agents competed after fresh approval. One Solana payment settled. Each test invoice received **1 test USDC** across the two monitored paths.
+
+[Verify the two public test runs](research/two-networks/) · [Download the offline walkthrough](https://github.com/HALTSEAL/payment-control-lab/raw/refs/heads/main/research/two-networks/index.html)
+
+The study uses one host and scripted agents. The read-only verifier runs separately from the diagnostic package. It checks past records and cannot send a payment.
+
 ## Open research · Who Gets the Final Say?
 
 **An agent can remember every instruction and still follow the wrong person.**
