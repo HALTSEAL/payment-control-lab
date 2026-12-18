@@ -38,6 +38,10 @@ The research files are available separately from the Lab source ZIP and wheel. B
 The Lab diagnoses supplied evidence. The SDK exercises explicit recovery calls.
 The private kit observes connected local application hooks. A reference pass only verifies the kit. Customer coverage and production readiness require separate evidence. After an owner review, [check qualification and pricing](https://haltseal.com/pricing/) or [ask about a different scope](https://haltseal.com/pricing/#request).
 
+## Inspect the Arc Testnet payout
+
+[Read the historical Circle Wallets transaction on Arc Testnet](docs/arc-testnet/README.md). The optional Python example queries a public receipt for one transfer of 1 test USDC. The diagnostic commands below continue to run offline.
+
 ## Five-minute start
 
 From a checkout, run one command:
