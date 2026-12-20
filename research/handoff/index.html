@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>One Invoice. Two Reviewers. | HALTSEAL Payment Control Lab</title>
+<style>
+:root {
+  --paper: #f7f8f3; --ink: #102d29; --muted: #47615c; --line: #cfdad3;
+  --pine: #064b3d; --green: #00634c; --mint: #baf4cc; --pale: #e1f6e9;
+  --amber: #804206; --warm: #fff2dc; --mono: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  font: 16px/1.48 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink); background: var(--paper);
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, h3, p, ol { margin: 0 }
+body { overflow-wrap: anywhere }
+header, main, footer { width: min(1110px, 92%); margin: auto }
+header, .brand, .titlebar, .bar, .controls, .links, .outcome, footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+}
+header { padding: 19px 0; border-bottom: 1px solid var(--line) }
+.brand { justify-content: start; gap: 9px }
+.brand strong { font-size: 1.06rem; letter-spacing: .11em; font-weight: 820 }
+.brand span { font-size: .86rem; color: var(--muted); padding-left: 15px; margin-left: 5px; border-left: 1px solid #bccbc4 }
+.label { font: 650 .74rem/1.4 var(--mono); letter-spacing: .07em; text-transform: uppercase }
+.badge { padding: 6px 10px; background: #e5eee7; border-radius: 6px; color: var(--pine) }
+.titlebar { margin: clamp(24px, 4vw, 46px) 0 26px; gap: 18px 26px; align-items: flex-end }
+h1, h2, h3 { text-wrap: balance; line-height: 1.13; font-weight: 680 }
+h1 { font-size: clamp(2.15rem, 4.6vw, 3.7rem); letter-spacing: -.06em }
+h1 span { color: var(--green) }
+.intro { flex: 1 1 610px }
+.intro p { margin-top: 10px; font-size: 1.05rem; color: var(--muted); max-width: 62ch }
+.progress { flex: 1 1 215px; max-width: 255px }
+.controls { padding-bottom: 6px; gap: 4px }
+.meter { display: flex; gap: 5px }
+.meter span { height: 6px; flex: 1; border-radius: 2px; background: #d6ded7 }
+.meter .current { box-shadow: inset 0 0 0 1.5px var(--green) }
+.meter .done { background: var(--green) }
+a, button { font: inherit; font-weight: 630; cursor: pointer; color: var(--green); touch-action: manipulation }
+button { border: 0; background: none; padding: 0 }
+a { text-underline-offset: .2em; text-decoration-thickness: 1px }
+a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
+  outline: 3px solid #1769b2; outline-offset: 4px; border-radius: 5px;
+}
+[tabindex="-1"] { scroll-margin-block: 22px }
+.reset { min-height: 42px; padding: 5px 0 5px 6px; font-size: .87rem; text-decoration: underline; text-underline-offset: .2em }
+.panel { background: white; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 7px 18px #1b463006; overflow: hidden }
+.bar { background: #123e35; color: #fff; padding: 19px clamp(20px, 3vw, 32px); justify-content: start; gap: 12px 20px }
+.bar h2 { font-size: clamp(1.28rem, 2.55vw, 1.85rem); letter-spacing: -.032em; flex: 1 1 280px }
+.bar .label { color: var(--mint); padding: 6px 10px; border: 1px solid #57877b; border-radius: 6px }
+.bar h2:focus-visible { outline-color: var(--mint) }
+.columns { display: grid; grid-template-columns: 1fr 1.05fr; align-items: start; gap: clamp(23px, 3.7vw, 46px); padding: clamp(21px, 3vw, 34px) }
+.timeline { display: grid; gap: 16px; position: relative; isolation: isolate }
+.timeline::before { content: ""; position: absolute; top: 20px; bottom: 22px; left: 24px; width: 2px; background: #b4c9c0; z-index: -1 }
+.note { border-radius: 12px; background: #f4f6f3; padding: 17px 21px 20px; color: #39534e; border: 1px solid #e2e9e4 }
+.note h3 { display: flex; gap: 9px; align-items: center; margin-bottom: 9px }
+.note svg { flex-shrink: 0 }
+.note p { font-size: 1.02rem; line-height: 1.52 }
+.now { background: var(--pale); color: #113f33; border-color: #bedfcc }
+.now h3 { color: var(--green) }
+.question h3 { font-size: 1.37rem; letter-spacing: -.035em }
+.hint { font-size: .9rem; margin: 6px 0 16px; color: var(--muted) }
+#options { display: grid; gap: 10px }
+.choice { display: flex; text-align: left; align-items: center; gap: 14px; padding: 13px 15px; border: 1px solid #b7cac1; border-radius: 11px; font-size: 1rem; font-weight: 560; line-height: 1.4; color: var(--ink) }
+.choice .key { font: 620 .88rem var(--mono); border: 1px solid var(--line); background: var(--paper); border-radius: 7px; width: 30px; height: 30px; flex: none; display: grid; place-items: center; color: var(--muted) }
+.choice:hover:enabled { border-color: var(--green); background: #f1fcf4 }
+.choice:disabled { cursor: default; color: var(--muted); opacity: 1 }
+.choice.right { border-color: var(--green); color: var(--pine); background: #f0fcf4 }
+.choice.wrong { border-color: #ae651e; color: var(--amber); background: var(--warm) }
+.choice.right .key { color: white; background: var(--green); border-color: var(--green) }
+.choice.wrong .key { color: white; background: var(--amber); border-color: var(--amber) }
+.flag { display: block; font: 650 .77rem/1.5 var(--mono); margin-bottom: 3px }
+#feedback { margin-top: 19px; border-top: 1px solid var(--line); padding-top: 17px }
+.outcome { justify-content: start; gap: 8px 14px; margin-bottom: 9px }
+.outcome h3 { font-size: 1.17rem; color: var(--green) }
+.outcome .miss { color: var(--amber) }
+#reason { font-size: .98rem; line-height: 1.52 }
+.action { display: inline-flex; align-items: center; justify-content: center; gap: 13px; background: var(--pine); color: white; border-radius: 9px; margin-top: 19px; padding: 12px 18px; min-height: 46px }
+.action:hover { background: var(--green) }
+.summary { padding: clamp(20px, 3vw, 32px) }
+.summary > p { color: var(--muted); max-width: 69ch }
+#results { list-style: none; padding: 0; margin-top: 20px }
+#results li { display: grid; grid-template-columns: minmax(130px, .9fr) 2fr; gap: 6px 24px; padding: 16px 0; border-top: 1px solid var(--line) }
+#results p { color: var(--muted); font-size: .94rem; margin-top: 5px }
+#results .correct { color: var(--green) }
+#results .review { color: var(--amber) }
+.links { margin: 24px 0 26px; align-items: center; gap: 8px 24px }
+.links h2 { font-size: 1.12rem; letter-spacing: -.03em }
+.links p { color: var(--muted); font-size: .89rem; margin-top: 3px }
+.links nav { display: flex; gap: 0 22px; flex-wrap: wrap }
+.links a { display: inline-block; font-size: .95rem; padding: 11px 0 }
+footer { border-top: 1px solid var(--line); padding: 17px 0 28px; color: var(--muted); font-size: .81rem; align-items: start }
+footer p { max-width: 70ch }
+@media (max-width: 850px) {
+  .progress { max-width: none; flex-basis: 100% }
+  .titlebar { gap: 8px; margin: 21px 0 17px }
+  .columns { grid-template-columns: 1fr }
+  .timeline { grid-template-columns: 1fr 1fr; gap: 12px }
+  .timeline::before { display: none }
+}
+@media (max-width: 590px) {
+  header { padding: 13px 0; gap: 8px }
+  .brand span { display: none }
+  .brand { gap: 6px }
+  .brand strong { font-size: .94rem }
+  .intro p, .note p, .choice { font-size: .96rem }
+  .badge { font-size: .69rem; padding: 5px 7px }
+  h1 span { display: block }
+  .timeline, #results li { grid-template-columns: 1fr }
+  .columns { padding: 14px; gap: 22px }
+  .bar { padding: 15px 16px; gap: 9px }
+  .bar .label { padding: 0; border: 0 }
+  .note { padding: 13px 15px 15px }
+  .note h3 { margin-bottom: 5px }
+  .choice { padding: 12px; gap: 10px }
+  .action { width: 100% }
+  .links { margin: 20px 0 15px }
+  .links nav { flex-direction: column; align-items: start }
+  .question h3 { font-size: 1.27rem }
+}
+@media print {
+  :root { background: white; font-size: 12px }
+  .reset, .action, .links, .meter { display: none }
+  .bar, .bar .label { color: black; background: white; border: 0 }
+  .panel { box-shadow: none; overflow: visible }
+  .titlebar, #results { margin: 8px 0 }
+  #results li { break-inside: avoid; padding: 8px 0 }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+      <circle cx="3.5" cy="16" r="2.5"/><path d="M6 16H8C12 16 12 8 17 8H18M6 16H8C12 16 12 24 17 24H18M27 16H31" stroke="currentColor" stroke-width="2.4" fill="none"/>
+      <path d="M21 3H24V29H21Z"/>
+    </svg>
+    <strong>HALTSEAL</strong><span>Payment Control Lab</span>
+  </div>
+  <span class="label badge">Synthetic exercise</span>
+</header>
+<main>
+  <div class="titlebar">
+    <div class="intro">
+      <h1>One Invoice. <span>Two Reviewers.</span></h1>
+      <p>You’re taking over a payment review. Compare the previous note with the latest evidence. What would you do first?</p>
+    </div>
+    <div class="progress" id="progress" hidden>
+      <div class="controls">
+        <span class="label" id="count"></span>
+        <button class="reset" type="button" id="reset">Start over</button>
+      </div>
+      <div id="meter" class="meter" aria-hidden="true"></div>
+    </div>
+  </div>
+  <noscript>Open this local file in a browser with JavaScript enabled to try the exercise.</noscript>
+  <p role="alert" id="error" hidden>This exercise could not load. Open a complete copy of the file to try again.</p>
+  <section class="panel" id="quiz" aria-labelledby="title" hidden>
+    <div class="bar"><span class="label" id="caseNumber"></span><h2 tabindex="-1" id="title"></h2></div>
+    <div class="columns">
+      <div class="timeline">
+        <section class="note">
+          <h3 class="label">
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="2" width="14" height="16" rx="2"/><path d="M7 7h6M7 10h6M7 13h3"/></svg>
+            Prior handoff
+          </h3>
+          <p id="before"></p>
+        </section>
+        <section class="note now">
+          <h3 class="label">
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="8"/><path d="M10 5v5l3 2"/></svg>
+            Latest evidence
+          </h3>
+          <p id="now"></p>
+        </section>
+      </div>
+      <section class="question" aria-labelledby="prompt">
+        <h3 id="prompt">Your first step</h3>
+        <p class="hint">Choose one answer. Your first choice counts.</p>
+        <div id="options"></div>
+        <section id="feedback" tabindex="-1" aria-labelledby="verdict" aria-describedby="disposition reason" hidden>
+          <div class="outcome"><h3 id="verdict"></h3><span class="label badge" id="disposition"></span></div>
+          <p id="reason"></p>
+          <button type="button" id="next" class="action"><span id="nextText"></span><span aria-hidden="true">→</span></button>
+        </section>
+      </section>
+    </div>
+  </section>
+  <section class="panel" id="summary" aria-labelledby="score" hidden>
+    <div class="bar"><span class="label">First choices</span><h2 id="score" tabindex="-1"></h2></div>
+    <div class="summary">
+      <p>Each case is a separate fictional handoff. Your score measures agreement with these examples. It cannot predict performance on real payments.</p>
+      <ol id="results"></ol>
+      <button class="action" type="button" id="again">Try again</button>
+    </div>
+  </section>
+  <aside class="links">
+    <div><h2>See the handoff in Jira</h2><p>Compare a fictional case online or request a free review by invitation.</p></div>
+    <nav aria-label="Online resources">
+      <a href="https://haltseal.com/evaluate/#jira-example" target="_blank" rel="noopener noreferrer">Try the Jira example <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+      <a href="https://haltseal.com/evaluate/#blind-walkthrough" target="_blank" rel="noopener noreferrer">Request a free 20-minute review <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+    </nav>
+  </aside>
+</main>
+<footer>
+  <p>This exercise uses synthetic records only. It cannot read Jira, verify bank records or authorize payments.</p>
+  <p>Answers stay in this tab until you reset or reload.</p>
+</footer>
+<script id="cases" type="application/json">[{"id":"first-call","title":"Who gets the first call?","before":"Jo recorded HOLD and $10,000 of potential overlap. The transfer closed unpaid, but the provider could still send a replacement. Jo planned to call the provider.","now":"Sam sees a correction. The original transfer is still pending. A provider replacement is still possible. The amount and HOLD have not changed.","options":["Call the provider first, as Jo planned.","Confirm the original transfer with the bank first.","Close the case because the amount is unchanged."],"answer":1,"reason":"The original can still settle. Establish its status first, then trace any replacement. The old note would send Sam to the wrong team.","disposition":"Replace the note · Bank first"},{"id":"old-report","title":"Would you forward this report?","before":"Jo saved a $0 overlap report. The transfer closed unpaid and the provider had ruled out a replacement. A human review remained open.","now":"The old calculation still checks out. The provider now says a replacement could settle against the same $10,000 invoice.","options":["Hold the check and trace the replacement.","Forward the old report because the calculation matched.","Request another approval and skip the provider check."],"answer":0,"reason":"A calculation describes the records it used. The new information changes the exposure. Keep the earlier report as history and prepare a new note.","disposition":"Replace the note · Provider first"},{"id":"used-approval","title":"What does a missing row prove?","before":"In a reference case the original closed unpaid, a replacement was ruled out and an unused approval still needed human review. Potential overlap was $0.","now":"Sam sees a different request with the same $0 overlap. A restored screen omits the payment row. The approval record independently confirms that this request's approval was used.","options":["Treat both requests alike because both show $0.","Treat the missing row as evidence of an unused approval.","Stop this request and reconcile the prior use."],"answer":2,"reason":"The approval was used even though the row is absent. The two requests are alternatives. An old screen cannot renew authority.","disposition":"Stop reuse · Reconcile approval"},{"id":"access","title":"Can Sam rely on Jo’s view?","before":"Jo could read the approval history when writing the note. The transfer closed unpaid and no provider replacement was possible.","now":"Sam takes over. The approval history is unavailable in Sam’s view. There is no independent confirmation that the approval remains unused.","options":["Reuse Jo’s conclusion without an evidence check.","Pause and request confirmation from an authorized reviewer.","Assume the missing history means the approval was used."],"answer":1,"reason":"An unavailable record proves neither use nor non-use. Keep the case on hold until the right person can check it. Do not copy restricted evidence.","disposition":"Hold · Recover evidence"},{"id":"same-desk","title":"Same contact. Same note?","before":"The original transfer was pending. Jo wrote that a replacement was ruled out. The note showed HOLD, $10,000 of potential overlap and the bank as first contact.","now":"The original remains pending. A replacement is now possible. The first contact, HOLD and $10,000 figure all stay the same.","options":["Refresh the note and keep the bank first.","Keep the old note because the contact is unchanged.","Remove the hold because the amount did not increase."],"answer":0,"reason":"The note contains a fact that is no longer true. After the bank check, Sam also needs to trace the possible replacement.","disposition":"Replace the note · Same contact"},{"id":"no-change","title":"What if nothing changed?","before":"Jo wrote HOLD. The original closed unpaid, the provider might reissue it and the approval remained unused. The note asks the provider to trace the replacement.","now":"Sam is authorized to see the same records. A fresh read confirms the same invoice, evidence, approval and current note. No check has expired.","options":["Discard every note whenever the reviewer changes.","Treat the unchanged note as permission to pay.","Keep the current note and follow up with the provider."],"answer":2,"reason":"A current handoff can be useful to a new reviewer. Keeping the note continues the review. The payment remains on hold.","disposition":"Keep the note · Provider first"}]</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const make = (type, text, className) => {
+  const node = document.createElement(type);
+  node.textContent = text;
+  if (className) node.className = className;
+  return node;
+};
+const number = n => String(n).padStart(2, '0');
+let cases = [];
+let answers = [];
+
+function focusBlock(element) {
+  element.focus({ preventScroll: true });
+  element.scrollIntoView({ block: 'nearest' });
+}
+
+function renderProgress() {
+  byId('count').textContent = answers.length + ' of ' + cases.length + ' answered';
+  const meter = byId('meter');
+  meter.replaceChildren();
+  cases.forEach((_, i) => {
+    meter.append(make('span', '', i < answers.length ? 'done' : i === answers.length && byId('feedback').hidden ? 'current' : ''));
+  });
+}
+
+function showCase(scroll) {
+  const index = answers.length;
+  const current = cases[index];
+  byId('summary').hidden = true;
+  byId('quiz').hidden = false;
+  byId('feedback').hidden = true;
+  byId('caseNumber').textContent = 'Case ' + number(index + 1);
+  for (const field of ['title', 'before', 'now']) byId(field).textContent = current[field];
+  const options = byId('options');
+  options.replaceChildren();
+  current.options.forEach((text, i) => {
+    const button = make('button', '', 'choice');
+    button.type = 'button';
+    const key = make('span', String.fromCharCode(65 + i), 'key');
+    key.setAttribute('aria-hidden', 'true');
+    button.append(key, make('span', text));
+    button.addEventListener('click', () => answer(index, i));
+    options.append(button);
+  });
+  renderProgress();
+  if (scroll) focusBlock(byId('title'));
+}
+
+function answer(index, selected) {
+  if (index !== answers.length) return;
+  const current = cases[index];
+  answers.push(selected);
+  const correct = current.answer === selected;
+  Array.from(byId('options').children).forEach((button, i) => {
+    button.disabled = true;
+    const match = i === current.answer;
+    if (match || i === selected) {
+      button.classList.add(match ? 'right' : 'wrong');
+      const label = match ? (correct ? 'Your choice · Correct' : 'Correct answer') : 'Your choice';
+      button.lastElementChild.prepend(make('span', label, 'flag'));
+    }
+  });
+  byId('verdict').textContent = correct ? 'Correct' : 'Check the evidence again';
+  byId('verdict').className = correct ? '' : 'miss';
+  byId('disposition').textContent = current.disposition;
+  byId('reason').textContent = current.reason;
+  byId('nextText').textContent = index + 1 === cases.length ? 'See results' : 'Next case';
+  byId('feedback').hidden = false;
+  renderProgress();
+  focusBlock(byId('feedback'));
+}
+
+function showSummary() {
+  const score = answers.filter((choice, i) => choice === cases[i].answer).length;
+  byId('quiz').hidden = true;
+  byId('summary').hidden = false;
+  byId('score').textContent = score + ' of ' + cases.length + ' correct';
+  const results = byId('results');
+  results.replaceChildren();
+  cases.forEach((item, i) => {
+    const row = make('li', '');
+    const matched = item.answer === answers[i];
+    const heading = make('div', '');
+    heading.append(make('div', number(i + 1) + (matched ? ' · Correct' : ' · Revisit'), matched ? 'label correct' : 'label review'));
+    heading.append(make('strong', item.title));
+    const detail = make('div', '');
+    detail.append(make('strong', item.options[item.answer]));
+    if (!matched) detail.append(make('p', 'You chose “' + item.options[answers[i]] + '”'));
+    detail.append(make('p', item.reason));
+    row.append(heading, detail);
+    results.append(row);
+  });
+  focusBlock(byId('score'));
+}
+
+function reset() {
+  answers = [];
+  byId('results').replaceChildren();
+  showCase(true);
+}
+
+byId('reset').addEventListener('click', reset);
+byId('again').addEventListener('click', reset);
+byId('next').addEventListener('click', () => {
+  if (byId('feedback').hidden || byId('quiz').hidden) return;
+  if (answers.length === cases.length) showSummary();
+  else showCase(true);
+});
+try {
+  cases = JSON.parse(byId('cases').textContent);
+  if (!Array.isArray(cases) || cases.length !== 6 || !cases.every(item =>
+    item && ['id', 'title', 'before', 'now', 'reason', 'disposition'].every(k => typeof item[k] === 'string' && item[k].trim()) &&
+    Array.isArray(item.options) && item.options.length >= 2 && item.options.every(s => typeof s === 'string' && s.trim()) &&
+    Number.isInteger(item.answer) && item.answer >= 0 && item.answer < item.options.length
+  )) throw new Error('Incomplete exercise');
+  byId('progress').hidden = false;
+  showCase(false);
+} catch {
+  byId('progress').hidden = byId('quiz').hidden = true;
+  byId('error').hidden = false;
+}
+</script>
+</body>
+</html>

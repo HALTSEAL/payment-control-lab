@@ -4,6 +4,16 @@
 
 [Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Try the handoff demo](https://haltseal.com/research/agent-authority/)
 
+## One Invoice. Two Reviewers.
+
+**Jo puts a $10,000 check on hold. Sam takes over. Who should Sam call first?**
+
+The amount and the hold stay the same. One correction sends Sam to the bank instead of the payment provider. Try six fictional handoffs, including a case where the original note is still useful.
+
+[Try the Jira example without signing in](https://haltseal.com/evaluate/#jira-example) · [Run the six cases offline](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/handoff) · [Request a free 20-minute review](https://haltseal.com/evaluate/#blind-walkthrough)
+
+The exercise uses fixed examples. No Jira installation, payment records or account access are needed. For an invited review, you keep the outcome private until we write down our first check.
+
 ## One Invoice. Two Agents. Two Networks.
 
 **Agent A lost the reply on Arc. Could Agent B pay the same invoice on Solana?**

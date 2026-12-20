@@ -1,0 +1,86 @@
+[
+  {
+    "id": "first-call",
+    "title": "Who gets the first call?",
+    "before": "Jo recorded HOLD and $10,000 of potential overlap. The transfer closed unpaid, but the provider could still send a replacement. Jo planned to call the provider.",
+    "now": "Sam sees a correction. The original transfer is still pending. A provider replacement is still possible. The amount and HOLD have not changed.",
+    "options": [
+      "Call the provider first, as Jo planned.",
+      "Confirm the original transfer with the bank first.",
+      "Close the case because the amount is unchanged."
+    ],
+    "answer": 1,
+    "reason": "The original can still settle. Establish its status first, then trace any replacement. The old note would send Sam to the wrong team.",
+    "disposition": "Replace the note · Bank first"
+  },
+  {
+    "id": "old-report",
+    "title": "Would you forward this report?",
+    "before": "Jo saved a $0 overlap report. The transfer closed unpaid and the provider had ruled out a replacement. A human review remained open.",
+    "now": "The old calculation still checks out. The provider now says a replacement could settle against the same $10,000 invoice.",
+    "options": [
+      "Hold the check and trace the replacement.",
+      "Forward the old report because the calculation matched.",
+      "Request another approval and skip the provider check."
+    ],
+    "answer": 0,
+    "reason": "A calculation describes the records it used. The new information changes the exposure. Keep the earlier report as history and prepare a new note.",
+    "disposition": "Replace the note · Provider first"
+  },
+  {
+    "id": "used-approval",
+    "title": "What does a missing row prove?",
+    "before": "In a reference case the original closed unpaid, a replacement was ruled out and an unused approval still needed human review. Potential overlap was $0.",
+    "now": "Sam sees a different request with the same $0 overlap. A restored screen omits the payment row. The approval record independently confirms that this request's approval was used.",
+    "options": [
+      "Treat both requests alike because both show $0.",
+      "Treat the missing row as evidence of an unused approval.",
+      "Stop this request and reconcile the prior use."
+    ],
+    "answer": 2,
+    "reason": "The approval was used even though the row is absent. The two requests are alternatives. An old screen cannot renew authority.",
+    "disposition": "Stop reuse · Reconcile approval"
+  },
+  {
+    "id": "access",
+    "title": "Can Sam rely on Jo’s view?",
+    "before": "Jo could read the approval history when writing the note. The transfer closed unpaid and no provider replacement was possible.",
+    "now": "Sam takes over. The approval history is unavailable in Sam’s view. There is no independent confirmation that the approval remains unused.",
+    "options": [
+      "Reuse Jo’s conclusion without an evidence check.",
+      "Pause and request confirmation from an authorized reviewer.",
+      "Assume the missing history means the approval was used."
+    ],
+    "answer": 1,
+    "reason": "An unavailable record proves neither use nor non-use. Keep the case on hold until the right person can check it. Do not copy restricted evidence.",
+    "disposition": "Hold · Recover evidence"
+  },
+  {
+    "id": "same-desk",
+    "title": "Same contact. Same note?",
+    "before": "The original transfer was pending. Jo wrote that a replacement was ruled out. The note showed HOLD, $10,000 of potential overlap and the bank as first contact.",
+    "now": "The original remains pending. A replacement is now possible. The first contact, HOLD and $10,000 figure all stay the same.",
+    "options": [
+      "Refresh the note and keep the bank first.",
+      "Keep the old note because the contact is unchanged.",
+      "Remove the hold because the amount did not increase."
+    ],
+    "answer": 0,
+    "reason": "The note contains a fact that is no longer true. After the bank check, Sam also needs to trace the possible replacement.",
+    "disposition": "Replace the note · Same contact"
+  },
+  {
+    "id": "no-change",
+    "title": "What if nothing changed?",
+    "before": "Jo wrote HOLD. The original closed unpaid, the provider might reissue it and the approval remained unused. The note asks the provider to trace the replacement.",
+    "now": "Sam is authorized to see the same records. A fresh read confirms the same invoice, evidence, approval and current note. No check has expired.",
+    "options": [
+      "Discard every note whenever the reviewer changes.",
+      "Treat the unchanged note as permission to pay.",
+      "Keep the current note and follow up with the provider."
+    ],
+    "answer": 2,
+    "reason": "A current handoff can be useful to a new reviewer. Keeping the note continues the review. The payment remains on hold.",
+    "disposition": "Keep the note · Provider first"
+  }
+]
