@@ -2,17 +2,15 @@
 
 **Can a retry pay the same invoice twice?** Replay 16 synthetic payment histories, test your decision rule and share the evidence with the workflow owner.
 
-[Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Try the handoff demo](https://haltseal.com/research/agent-authority/)
+[Run the Lab](#five-minute-start) · [Check your own rule](#check-your-own-decision-function) · [Who has authority? Mina and Theo](https://haltseal.com/research/agent-authority/)
 
 ## One Invoice. Two Reviewers.
 
-**Jo puts a $10,000 check on hold. Sam takes over. Who should Sam call first?**
+**Same $10,000 hold. Different next call.**
 
-The amount and the hold stay the same. One correction sends Sam to the bank instead of the payment provider. Try six fictional handoffs, including a case where the original note is still useful.
+Jo puts a replacement check on hold. Sam takes over. One correction changes who Sam should ask first. [Try the Jira example without signing in](https://haltseal.com/evaluate/#jira-example) or [download six fictional handoffs to try offline](https://github.com/HALTSEAL/payment-control-lab/raw/refs/heads/main/research/handoff/index.html).
 
-[Try the Jira example without signing in](https://haltseal.com/evaluate/#jira-example) · [Run the six cases offline](https://github.com/HALTSEAL/payment-control-lab/tree/main/research/handoff) · [Request a free 20-minute review](https://haltseal.com/evaluate/#blind-walkthrough)
-
-The exercise uses fixed examples. No Jira installation, payment records or account access are needed. For an invited review, you keep the outcome private until we write down our first check.
+[Request a free 20-minute review](https://haltseal.com/evaluate/#blind-walkthrough) by invitation. Use our fictional example or describe a closed case in general terms. Keep your records private. We write down who to ask, what to ask and why before you reveal the outcome.
 
 ## One Invoice. Two Agents. Two Networks.
 
@@ -150,15 +148,14 @@ Policy checks use `EXPECTATIONS_MET`, `EXPECTATIONS_NOT_MET`, or `INCONCLUSIVE`,
 
 **Demo exit 0 only means the expected synthetic diagnoses were reproduced.** Do not use the demo command as an approval gate. `report.json` records both diagnostic and process exits when `--ci-mode` applies. See [interpreting results](docs/INTERPRETING_RESULTS.md) for CI use and limitations.
 
-## Bring one workflow to a paid assessment
+## Optional workflow review
 
-The free diagnostics work independently of HALTSEAL's paid services. Fix local code, improve record mapping, and keep the checks in CI without purchasing a service. Each result separates those actions from questions about actual path coverage, final evidence, and the decision owner.
+You can fix code, improve record mapping and keep these checks in CI for free.
 
-If one actual workflow needs help answering those questions, [discuss a scoped paid workflow assessment](https://haltseal.com/evaluate/?source=payment-control-lab#contact).
+- **One closed case.** The [one-time workflow review](https://haltseal.com/pricing/#workflow-review) covers one payment or refund workflow and up to two paths. You receive a timeline, a map of the paths, evidence gaps and a one-page guide to who checks what next.
+- **Custom evaluation.** For a different scope or technical testing, [discuss your workflow](https://haltseal.com/evaluate/?source=payment-control-lab#contact). Scope and fees are agreed separately. See the [assessment guide](docs/WORKFLOW_ASSESSMENT.md).
 
-Bring the original path, the backup path, and the role that decides whether to release again. The next deliverable is one workflow readout, one page of findings and next steps, and supporting records. Further work can proceed to shadow evaluation with no payment authority; selective enforcement requires technical validation and customer approval. See [assessment scope](docs/WORKFLOW_ASSESSMENT.md).
-
-CLI reports stay local. The assessment link does not upload them. The optional customer CI template uploads the three reports to GitHub with explicit retention; agree access and review permitted labels before adopting it.
+Leave records and account details out of the first inquiry. These links never upload reports. The optional customer CI template uploads three reports to GitHub with explicit retention. Agree on access and permitted labels before adopting it.
 
 ## Development and packaging
 

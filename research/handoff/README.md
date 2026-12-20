@@ -39,6 +39,6 @@ These are six independent teaching examples for one full invoice per exercise. T
 
 Jo and Sam are characters. No Jira users, shared receipts or permissions are provisioned. The Jira demonstration keeps synthetic use receipts separate per reviewer. The exercise does not read a bank, determine eligibility to pay, control payments or validate a customer's policy. The diagnostic CLI keeps its existing 16 histories and decision contract.
 
-## Bring one closed case
+## Compare a case with us
 
-[Request a free 20-minute review by invitation](https://haltseal.com/evaluate/#blind-walkthrough). Ask for two times. Keep files, names, invoice numbers and the final outcome private. We will write down who we would ask first and which record we would check before hearing how the case ended.
+[Request a free 20-minute review by invitation](https://haltseal.com/evaluate/#blind-walkthrough). Ask for two times without sending any files or case details. Use our fictional example or describe a closed case in general terms during the call. We write down who to ask, what to ask and why before you reveal the outcome. You keep the note.

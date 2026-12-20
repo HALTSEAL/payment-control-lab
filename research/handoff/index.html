@@ -82,17 +82,22 @@ a:focus-visible, button:focus-visible, [tabindex="-1"]:focus-visible {
 .action { display: inline-flex; align-items: center; justify-content: center; gap: 13px; background: var(--pine); color: white; border-radius: 9px; margin-top: 19px; padding: 12px 18px; min-height: 46px }
 .action:hover { background: var(--green) }
 .summary { padding: clamp(20px, 3vw, 32px) }
-.summary > p { color: var(--muted); max-width: 69ch }
-#results { list-style: none; padding: 0; margin-top: 20px }
+.scope { padding: 15px clamp(16px, 3vw, 32px); color: var(--muted); font-size: .95rem }
+.summary h2 { font-size: 1.22rem; letter-spacing: -.03em }
+#results { list-style: none; padding: 0; margin-top: 14px }
 #results li { display: grid; grid-template-columns: minmax(130px, .9fr) 2fr; gap: 6px 24px; padding: 16px 0; border-top: 1px solid var(--line) }
 #results p { color: var(--muted); font-size: .94rem; margin-top: 5px }
 #results .correct { color: var(--green) }
 #results .review { color: var(--amber) }
-.links { margin: 24px 0 26px; align-items: center; gap: 8px 24px }
-.links h2 { font-size: 1.12rem; letter-spacing: -.03em }
-.links p { color: var(--muted); font-size: .89rem; margin-top: 3px }
-.links nav { display: flex; gap: 0 22px; flex-wrap: wrap }
-.links a { display: inline-block; font-size: .95rem; padding: 11px 0 }
+.links { margin: 20px 0; gap: 12px 20px; padding: 20px clamp(16px, 2.5vw, 30px); background: var(--pale); border: 1px solid #bedfcc; border-radius: 16px }
+.links h2 { font-size: 1.23rem; letter-spacing: -.035em }
+.links p { color: #31594f; font-size: .92rem; margin-top: 6px; max-width: 56ch }
+.links nav { display: flex; gap: 6px 18px; align-items: center; flex-wrap: wrap }
+.links a { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-size: .95rem; min-height: 46px; padding-block: 9px; text-align: center }
+.links svg { flex: none }
+.jira-link { color: white; background: var(--pine); border-radius: 9px; text-decoration: none; padding-inline: 16px }
+.jira-link:hover { background: var(--green) }
+.summary { margin-bottom: 20px }
 footer { border-top: 1px solid var(--line); padding: 17px 0 28px; color: var(--muted); font-size: .81rem; align-items: start }
 footer p { max-width: 70ch }
 @media (max-width: 850px) {
@@ -118,8 +123,9 @@ footer p { max-width: 70ch }
   .note h3 { margin-bottom: 5px }
   .choice { padding: 12px; gap: 10px }
   .action { width: 100% }
-  .links { margin: 20px 0 15px }
-  .links nav { flex-direction: column; align-items: start }
+  .links { margin: 14px 0; padding: 17px 15px 10px }
+  .links nav { flex-direction: column; align-items: stretch; width: 100%; gap: 4px }
+  .links a { font-size: .91rem }
   .question h3 { font-size: 1.27rem }
 }
 @media print {
@@ -192,19 +198,23 @@ footer p { max-width: 70ch }
   </section>
   <section class="panel" id="summary" aria-labelledby="score" hidden>
     <div class="bar"><span class="label">First choices</span><h2 id="score" tabindex="-1"></h2></div>
-    <div class="summary">
-      <p>Each case is a separate fictional handoff. Your score measures agreement with these examples. It cannot predict performance on real payments.</p>
-      <ol id="results"></ol>
-      <button class="action" type="button" id="again">Try again</button>
-    </div>
+    <p class="scope">Your score covers six fictional handoffs. It cannot predict performance on real payments.</p>
   </section>
-  <aside class="links">
-    <div><h2>See the handoff in Jira</h2><p>Compare a fictional case online or request a free review by invitation.</p></div>
+  <aside class="links" aria-labelledby="next-step">
+    <div>
+      <h2 id="next-step">Same $10,000 hold. Different next call.</h2>
+      <p>See how one fact changes the first call. By invitation, we’ll review our example or a closed case with you. No files needed.</p>
+    </div>
     <nav aria-label="Online resources">
-      <a href="https://haltseal.com/evaluate/#jira-example" target="_blank" rel="noopener noreferrer">Try the Jira example <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+      <a class="jira-link" href="https://haltseal.com/evaluate/#jira-example" target="_blank" rel="noopener noreferrer">Try the Jira example <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
       <a href="https://haltseal.com/evaluate/#blind-walkthrough" target="_blank" rel="noopener noreferrer">Request a free 20-minute review <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
     </nav>
   </aside>
+  <section class="panel summary" id="answers" aria-labelledby="answers-title" hidden>
+    <h2 id="answers-title">Review the six handoffs</h2>
+    <ol id="results"></ol>
+    <button class="action" type="button" id="again">Try again</button>
+  </section>
 </main>
 <footer>
   <p>This exercise uses synthetic records only. It cannot read Jira, verify bank records or authorize payments.</p>
@@ -241,7 +251,7 @@ function renderProgress() {
 function showCase(scroll) {
   const index = answers.length;
   const current = cases[index];
-  byId('summary').hidden = true;
+  byId('summary').hidden = byId('answers').hidden = true;
   byId('quiz').hidden = false;
   byId('feedback').hidden = true;
   byId('caseNumber').textContent = 'Case ' + number(index + 1);
@@ -288,7 +298,7 @@ function answer(index, selected) {
 function showSummary() {
   const score = answers.filter((choice, i) => choice === cases[i].answer).length;
   byId('quiz').hidden = true;
-  byId('summary').hidden = false;
+  byId('summary').hidden = byId('answers').hidden = false;
   byId('score').textContent = score + ' of ' + cases.length + ' correct';
   const results = byId('results');
   results.replaceChildren();
@@ -305,7 +315,8 @@ function showSummary() {
     row.append(heading, detail);
     results.append(row);
   });
-  focusBlock(byId('score'));
+  byId('score').focus({ preventScroll: true });
+  byId('summary').scrollIntoView({ block: 'start' });
 }
 
 function reset() {
