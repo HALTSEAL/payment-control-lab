@@ -2,8 +2,60 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { pathToFileURL } = require('node:url');
 const { spawnSync } = require('node:child_process');
 const { chromium } = require('../.browser-check/node_modules/playwright');
+
+// Keep both ways to continue close to the score, before the six explanations.
+// The exercise remains offline. Check link destinations without opening them.
+async function checkHandoff(page, out) {
+  const url = pathToFileURL(path.resolve('research/handoff/index.html')).href;
+  const cases = JSON.parse(fs.readFileSync('research/handoff/cases.json', 'utf8'));
+  const links = page.locator('.links nav a');
+  const checks = [];
+  await page.emulateMedia({ media: 'screen' });
+  for (const [width, height] of [[320, 568], [390, 844], [768, 1024], [1280, 720]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto(url);
+    assert.deepEqual(await links.evaluateAll(nodes => nodes.map(a => a.href)), [
+      'https://haltseal.com/evaluate/#jira-example',
+      'https://haltseal.com/evaluate/#blind-walkthrough',
+    ]);
+    for (const perfect of [false, true]) {
+      assert.ok(await links.first().isVisible());
+      assert.ok(await links.last().isVisible());
+      assert.ok(await page.locator('#answers').isHidden());
+      for (const item of cases) {
+        await page.locator('#options button').nth(perfect ? item.answer : 0).press('Enter');
+        await page.locator('#next').press('Enter');
+      }
+      const score = perfect ? cases.length : cases.filter(item => item.answer === 0).length;
+      assert.equal(await page.locator('#score').innerText(), `${score} of ${cases.length} correct`);
+      assert.equal(await page.locator('#results li').count(), cases.length);
+      assert.equal(await page.evaluate(() => document.activeElement.id), 'score');
+      const visible = await page.evaluate(() =>
+        document.documentElement.scrollWidth <= innerWidth &&
+        ['#score', '.links a:first-child', '.links a:last-child'].every(selector => {
+          const el = document.querySelector(selector);
+          const box = el.getBoundingClientRect();
+          return box.top >= 0 && box.bottom <= innerHeight && box.left >= 0 && box.right <= innerWidth &&
+            el.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2));
+        })
+      );
+      assert.ok(visible, `Handoff score and both links must fit at ${width} × ${height}`);
+      for (const link of [links.first(), links.last()]) {
+        await page.keyboard.press('Tab');
+        assert.ok(await link.evaluate(el => document.activeElement === el));
+      }
+      if (!perfect) await page.screenshot({ path: `${out}/handoff-${width}.png` });
+      checks.push({ width, height, score, bothLinksInView: true });
+      await page.locator('#again').press('Enter');
+      assert.equal(await page.locator('#results li').count(), 0);
+      assert.equal(await page.evaluate(() => document.activeElement.id), 'title');
+    }
+  }
+  return checks;
+}
 
 async function main() {
   const out = 'out/browser-quality';
@@ -95,9 +147,12 @@ async function main() {
         }
       }
     }
-    const record = { browser: browser.version(), layoutChecks: checks.length, ownerSummaryPdfCount: commands.length, checks };
+    const handoffs = await checkHandoff(page, out);
+    assert.deepEqual(errors, []);
+    assert.deepEqual(externalRequests, []);
+    const record = { browser: browser.version(), layoutChecks: checks.length, ownerSummaryPdfCount: commands.length, checks, handoffs };
     fs.writeFileSync(`${out}/verification.json`, JSON.stringify(record, null, 2) + '\n');
-    console.log(`PASS ${checks.length} screen/print layouts, keyboard disclosures and comparison regions, no scripts or external asset requests, and ${commands.length} one-page A4 owner summaries.`);
+    console.log(`PASS ${checks.length} script-free report layouts, keyboard disclosures and comparison regions, ${commands.length} one-page A4 owner summaries, and ${handoffs.length} handoff summaries. No external asset requests.`);
   } finally {
     await browser.close();
   }

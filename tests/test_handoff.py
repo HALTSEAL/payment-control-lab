@@ -36,6 +36,23 @@ class Handoff(unittest.TestCase):
                     replay(items, '<script id="cases" type="application/json">'
                            + json.dumps(items) + '</script>')
 
+    def test_next_steps_are_static_and_precede_explanations(self):
+        for target in ("jira-example", "blind-walkthrough"):
+            url = f'https://haltseal.com/evaluate/#{target}'
+            self.assertEqual(self.html.count(url), 1)
+            self.assertLess(self.html.index('id="score"'), self.html.index(url))
+            self.assertLess(self.html.index(url), self.html.index('id="results"'))
+            self.assertIn(f'href="{url}" target="_blank" rel="noopener noreferrer"', self.html)
+        self.assertIn('<noscript>', self.html)
+        self.assertIn('by invitation', self.html.lower())
+
+    def test_readme_separates_review_questions_from_custom_assessment(self):
+        readme = (ROOT / "README.md").read_text("utf-8")
+        self.assertIn("](https://haltseal.com/pricing/#workflow-review)", readme)
+        self.assertIn("](https://haltseal.com/evaluate/?source=payment-control-lab#contact)", readme)
+        self.assertIn("](https://haltseal.com/research/agent-authority/)", readme)
+        self.assertIn("/research/handoff/index.html)", readme)
+
     def test_website_links_and_scope(self):
         for doc in [self.html, (ROOT / "README.md").read_text("utf-8"),
                     (STUDY / "README.md").read_text("utf-8")]:
